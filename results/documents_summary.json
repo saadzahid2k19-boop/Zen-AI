@@ -1,0 +1,87 @@
+{
+ "documents": {
+  "fed_svb_review": {
+   "title": "Federal Reserve: Review of the Supervision and Regulation of Silicon Valley Bank (April 2023)",
+   "url": "https://www.federalreserve.gov/publications/files/svb-review-20230428.pdf",
+   "pages": 118,
+   "words": 42319,
+   "passages": 272,
+   "empty_pages": 6,
+   "sample": "Federal Reserve Supervision 29 Supervisory Portfolio Structure and Supervisory Activities 48 The eight U.S. global systemically important banks are supervised in the Large Institution Supervision Coordinating Committee (LISCC). Supervisory Portfolio Structure The Federal Reserve categorizes supervised firms into portfolios for which supervisory activities are scaled to a firm’s risks, size, complexity, and business activities and the regulatory requirements applicable to a given firm. This report focuses on two of those portfolios: • Regional banking organizations (RBOs): U.S. firms with total"
+  },
+  "fed_oig_svb": {
+   "title": "Federal Reserve OIG: Material Loss Review of Silicon Valley Bank (September 2023)",
+   "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.pdf",
+   "pages": 53,
+   "words": 18186,
+   "passages": 115,
+   "empty_pages": 5,
+   "sample": "2023-SR-B-013 20 of 53 Start date Report issue date Scope Subject 11/30/2020 05/03/2021 Bank Full-scope CAMELS exam (joint) 11/30/2020 02/11/2021 Bank Target IT exam (joint) 03/22/2021 07/09/2021 Holding company Nonbank reviewb 04/05/2021 07/09/2021 Holding company Holding company inspection 04/26/2021 08/06/2021 Bank Target IT exam (joint) 05/24/2021 08/17/2021 Bank Asset quality target (joint) 07/26/2021 03/07/2022 Bank BSA/AML and OFAC exam (joint) 08/16/2021 11/02/2021 Holding company Liquidity target 09/07/2021 08/17/2022 Bank Supervisory CAMELS ratings letter (joint) 09/07/2021 08/17/202"
+  },
+  "fdic_signature_review": {
+   "title": "FDIC: Supervision of Signature Bank (April 2023)",
+   "url": "https://www.fdic.gov/news/press-releases/2023/pr23033a.pdf",
+   "pages": 63,
+   "words": 25889,
+   "passages": 161,
+   "empty_pages": 1,
+   "sample": "rating of “3” starting in 2019 and reported that funds management practices required improvement. The RMS Manual of Examination Policies defines a “3” and “4” Liquidity Component rating as follows: “3” Liquidity Component Rating Definition “4” Liquidity Component Rating Definition A rating of “3” indicates liquidity levels or funds management practices in need of improvement. Institutions rated “3” may lack ready access to funds on reasonable terms or may evidence significant weaknesses in funds management practices. A rating of “4” indicates deficient liquidity levels or inadequate funds mana"
+  },
+  "fdic_oig_signature": {
+   "title": "FDIC OIG: Material Loss Review of Signature Bank of New York (October 2023)",
+   "url": "https://www.fdicoig.gov/sites/default/files/reports/2023-10/EVAL-24-02.pdf",
+   "pages": 67,
+   "words": 24768,
+   "passages": 152,
+   "empty_pages": 9,
+   "sample": "ROE, the FDIC documented concerns with risks related to uninsured deposits. The FDIC’s ROE as of December 31, 2021, noted: Management believes that the deposits base is considerably stable based on the length of time of relationships, the volume of client accounts, and the various types of products that clients utilize at the Bank. However, management’s assumptions are not well documented and have not been substantiated. As such, improved liquidity stress testing and contingency funding planning is needed to provide sufficient identification, measurement, monitoring, and control of the uninsur"
+  },
+  "fdic_first_republic_review": {
+   "title": "FDIC: Supervision of First Republic Bank (September 2023)",
+   "url": "https://www.fdic.gov/news/press-releases/2023/pr23073a.pdf",
+   "pages": 63,
+   "words": 27229,
+   "passages": 163,
+   "empty_pages": 1,
+   "sample": "deposits prompted a negative market response, a significant decline in the bank’s stock price and a resumption of deposit outflows of more than $10 billion between Wednesday, April 26 and Friday, April 28, 2023. The FDIC also noted that the bank had not been successful at executing any major component of the Go-Forward Plan. Given the further deterioration in the bank’s condition with the additional deposit loss, and the lack of progress and prospects for improving the bank’s condition, the FDIC and CADFPI downgraded the bank to problem status on April 28, 2023. The downgrade shifted the bank’"
+  },
+  "fdic_oig_first_republic": {
+   "title": "FDIC OIG: Material Loss Review of First Republic Bank (November 2023)",
+   "url": "https://www.fdicoig.gov/sites/default/files/reports/2023-12/EVAL-24-03.pdf",
+   "pages": 72,
+   "words": 27002,
+   "passages": 170,
+   "empty_pages": 4,
+   "sample": "liabilities, including issuance of adjustable-rate loans and match funding those with liabilities. The policy also included First Republic’s Board of Directors approving and monitoring interest rate risk limits, including First Republic’s EVE. Duration Mismatches Inconsistent with First Republic’s Framework: First Republic had an asset/liability mismatch that was inconsistent with its Interest Rate / Market Risk Management Framework. As previously discussed, First Republic’s policy stated that it aimed to maintain a balanced match of assets and liabilities to limit the volatility of earnings a"
+  },
+  "fdic_oig_republic_first": {
+   "title": "FDIC OIG: Material Loss Review of Republic First Bank (March 2025)",
+   "url": "https://www.fdicoig.gov/sites/default/files/reports/2025-03/EVAL-2025-01%20Material%20Loss%20Review%20of%20Republic%20First%20Bank.pdf",
+   "pages": 69,
+   "words": 28899,
+   "passages": 181,
+   "empty_pages": 2,
+   "sample": "Material Loss Review Republic First Bank 15 These issues would ultimately form the basis of significant dysfunction within the Board and management. Specifically, the related-party transactions and concerns about the CEO/Chairman’s management were described in public statements made by Board members in March 2022.34 These concerns also led to a lawsuit filed the same month by the aforementioned shareholder group against the Bank’s holding company, the CEO/Chairman, and other Directors aligned with him. Ultimately, during a special meeting of the Board in May 2022 following the death of one of "
+  },
+  "gao_2023_failures": {
+   "title": "GAO: Preliminary Review of Agency Actions Related to March 2023 Bank Failures (April 2023)",
+   "url": "https://www.gao.gov/assets/820/819616.pdf",
+   "pages": 51,
+   "words": 15548,
+   "passages": 101,
+   "empty_pages": 0,
+   "sample": "Letter Page 14 GAO-23-106736 2023 Failed Banks to SVB and Signature Bank’s rapid growth and risk-management practices.20 In prior work, we identified aggressive growth strategies using nontraditional, riskier funding as a factor in bank failures.21 Less stable funding. SVB and Signature Bank reported increasing levels of uninsured deposits, which can be an unstable source of funding for banks. SVB and Signature Bank relied on uninsured deposits to support their rapid growth. At the end of 2021, SVB and Signature Bank reported uninsured deposits to total assets at 80 percent and 82 percent, res"
+  },
+  "svb_10k_2022": {
+   "title": "SVB Financial Group: 2022 Annual Report (Form 10-K), Risk Factors section (filed February 2023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/719739/000071973923000021/sivb-20221231.htm",
+   "pages": 32,
+   "words": 18638,
+   "passages": 125,
+   "empty_pages": 0,
+   "sample": "or merge with another entity or otherwise receive a significant equity investment. By contrast, a low demand for public equity or M&A transactions or an inability to complete such transactions due to events affecting market conditions generally, could result in fewer transactions overall and therefore decrease revenues of SVB Securities, our investment banking business, as such revenues stem primarily from underwriting and advisory fees associated with capital markets and M&A transactions. A relative decline in public equity and M&A transactions in 2022, when compared to the strong capital mar"
+  }
+ },
+ "problems": {},
+ "total_passages": 1440
+}

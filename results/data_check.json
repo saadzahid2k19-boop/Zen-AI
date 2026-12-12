@@ -1,0 +1,647 @@
+{
+ "definition_urls": {
+  "failures": "https://api.fdic.gov/banks/docs/failure_properties.yaml",
+  "financials": "https://api.fdic.gov/banks/docs/risview_properties.yaml",
+  "institutions": "https://api.fdic.gov/banks/docs/institution_properties.yaml",
+  "spreadsheet": "https://api.fdic.gov/banks/docs/All%20Financial%20Reports.xlsx"
+ },
+ "definition_counts": {
+  "failures": 21,
+  "financials": 2378,
+  "institutions": 152
+ },
+ "wanted_fields": {
+  "ASSET": {
+   "meaning": "total assets",
+   "defined": true,
+   "fdic_title": "Total assets | The sum of all assets owned by the institution including cash, loans, securities, bank premises and other assets. This total does not include off"
+  },
+  "DEP": {
+   "meaning": "total deposits",
+   "defined": true,
+   "fdic_title": "Total deposits | The sum of all deposits including demand deposits, money market deposits, other savings deposits, time deposits and deposits in foreign offices"
+  },
+  "EQ": {
+   "meaning": "equity",
+   "defined": true,
+   "fdic_title": "Equity capital | Total equity capital (includes preferred and common stock, surplus and undivided profits)."
+  },
+  "NETINC": {
+   "meaning": "net income",
+   "defined": true,
+   "fdic_title": "Net income | Net interest income plus total noninterest income plus realized gains (losses) on securities and extraordinary items, less total noninterest expens"
+  },
+  "ROA": {
+   "meaning": "return on assets",
+   "defined": true,
+   "fdic_title": "Return on assets (ROA) | Net income after taxes and extraordinary items (annualized) as a percent of average total assets."
+  },
+  "NIMY": {
+   "meaning": "net interest margin",
+   "defined": true,
+   "fdic_title": "NET INTEREST MARGIN"
+  },
+  "LNLSNET": {
+   "meaning": "net loans",
+   "defined": true,
+   "fdic_title": "LOANS AND LEASES-NET"
+  },
+  "NTLNLSR": {
+   "meaning": "net charge-off rate",
+   "defined": true,
+   "fdic_title": "NET CHARGE-OFFS/LOANS & LEASES"
+  },
+  "NCLNLSR": {
+   "meaning": "noncurrent loans rate",
+   "defined": true,
+   "fdic_title": "N/C LNS & LS/GROSS LNS & LS"
+  },
+  "P3ASSET": {
+   "meaning": "loans 30-89 days late",
+   "defined": true,
+   "fdic_title": "30-89 DAYS P/D-TOTAL ASSETS"
+  },
+  "P9ASSET": {
+   "meaning": "loans 90+ days late",
+   "defined": true,
+   "fdic_title": "90+ DAYS P/D-TOTAL ASSETS"
+  },
+  "NAASSET": {
+   "meaning": "nonaccrual loans",
+   "defined": true,
+   "fdic_title": "NONACCRUAL-TOTAL ASSETS"
+  },
+  "RBC1AAJ": {
+   "meaning": "leverage (tier 1) ratio",
+   "defined": true,
+   "fdic_title": "LEVERAGE RATIO-PCA"
+  },
+  "RBCRWAJ": {
+   "meaning": "total risk-based capital ratio",
+   "defined": true,
+   "fdic_title": "TOTAL RBC RATIO-PCA"
+  },
+  "BRO": {
+   "meaning": "brokered deposits",
+   "defined": true,
+   "fdic_title": "BROKERED DEP"
+  },
+  "LNRE": {
+   "meaning": "real estate loans",
+   "defined": true,
+   "fdic_title": "RE LOANS"
+  },
+  "LNRECONS": {
+   "meaning": "construction loans",
+   "defined": true,
+   "fdic_title": "RE CONSTRUCTION & LAND DEVELOP"
+  },
+  "LNREMULT": {
+   "meaning": "multifamily loans",
+   "defined": true,
+   "fdic_title": "RE MULTIFAMILY"
+  },
+  "LNCI": {
+   "meaning": "business loans",
+   "defined": true,
+   "fdic_title": "C&I LOANS"
+  },
+  "SC": {
+   "meaning": "securities",
+   "defined": true,
+   "fdic_title": "SECURITIES"
+  },
+  "SCHA": {
+   "meaning": "held-to-maturity securities",
+   "defined": true,
+   "fdic_title": "SECURITIES-HA"
+  },
+  "SCAF": {
+   "meaning": "available-for-sale securities",
+   "defined": true,
+   "fdic_title": "SECURITIES-AF"
+  },
+  "DEPUNA": {
+   "meaning": "estimated uninsured deposits",
+   "defined": true,
+   "fdic_title": "EST UNINSURED DEP IN DOM-OFF IN INSURED BRANCHES IN US TERR AND POSSESSIONS"
+  },
+  "ELNATR": {
+   "meaning": "provision for loan losses",
+   "defined": true,
+   "fdic_title": "PROVISIONS FOR CREDIT LOSSES"
+  },
+  "CHBAL": {
+   "meaning": "cash and balances due",
+   "defined": true,
+   "fdic_title": "CASH & DUE FROM DEPOSITORY INST"
+  }
+ },
+ "search_hits": {
+  "uninsured": [
+   "DEPUNA: EST UNINSURED DEP IN DOM-OFF IN INSURED BRANCHES IN US TERR AND POSSESSIONS",
+   "DEPUNAR: EST UNINSURED DEP IN DOM-OFF IN INSURED BRANCHES IN US TERR AND POSSESSIONS",
+   "DEPUNINS: ESTIMATED UNINSURED DEPOSITS IN DOMESTIC OFFICES AND IN INSURED BRANCHES IN US TERRITORIES AND POSSESSIONS"
+  ],
+  "unrealized": [],
+  "brokered": [
+   "BRO: BROKERED DEP",
+   "BROR: BROKERED RATIO",
+   "BROINS: BROKERED DEP-INSURED",
+   "BROINSR: BROKERED DEP-INSURED RATIO",
+   "DEPLSNB: DEP THRU LIST SVC NOT BROKERED",
+   "DEPLSNBR: DEP THRU LIST SVC NOT BROKERED RATIO",
+   "BROINSLG: BROKERED DEP-INSURED-LARGE"
+  ],
+  "leverage": [
+   "RBC1AAJ: LEVERAGE RATIO-PCA",
+   "AVMMLF: Quarterly average amount of assets purchased under the MMLF and excluded from \u201cTotal assets for the leverage ratio.\u201d",
+   "AVMMLFR: Quarterly average amount of assets purchased under the MMLF and excluded from \u201cTotal assets for the leverage ratio.\u201d ratio",
+   "AVPPPPLG: Quarterly average amount of PPP loans pledged to the PPPLF and excluded from \u201cTotal assets for the leverage ratio.\u201d",
+   "AVPPPPLGR: Quarterly average amount of PPP loans pledged to the PPPLF and excluded from \u201cTotal assets for the leverage ratio.\u201d ratio"
+  ],
+  "held-to-maturity": [
+   "SCHF: TOTAL HELD-TO-MATURITY AT FAIR VALUE SECURITIES ON A CONSOLIDATED BASIS",
+   "IGLSCH: HELD-TO-MATURITY SECS G/L"
+  ],
+  "available-for-sale": [
+   "SCAA: TOTAL AVAILABLE-FOR-SALE AT AMORTIZED COST SECURITIES ON A CONSOLIDATED BASIS",
+   "IGLSCA: AVAILABLE-FOR-SALE SECS G/L",
+   "IGLSCAQ: AVAILABLE-FOR-SALE SEC G/L-QTR"
+  ],
+  "noncurrent": [
+   "IDNCGTPR: NONCURRENT LOANS WHICH ARE WHOLLY OR PARTIALLY GUARANTEED BY THE U.S. GOVERNMENT RATIO"
+  ],
+  "charge-off": [
+   "SUBCHAPS: Subchapter S Corporations | The Small Business Job Protection Act of 1996 changed the Internal Revenue Code to allow financial institutions ",
+   "DRLNLS: TOTAL LN&LS CHARGE-OFFS",
+   "DRLNLSR: TOTAL LN&LS CHARGE-OFFS RATIO",
+   "DRLNLSQ: TOTAL LN&LS CHARGE-OFFS QUARTERLY",
+   "DRLNLSQR: TOTAL LN&LS CHARGE-OFFS QUARTERLY RATIO",
+   "NTLNLS: TOTAL LN&LS NET CHARGE-OFFS",
+   "NTLNLSCOR: TOTAL LN&LS NET CHARGE-OFFS RATIO",
+   "NTLNLSQ: TOTAL LN&LS NET CHARGE-OFFS QUARTERLY",
+   "NTLNLSQA: TOTAL LN&LS NET CHARGE-OFFS QUARTERLY",
+   "NTLNLSCOQR: TOTAL LN&LS NET CHARGE-OFFS QUARTERLY RATIO",
+   "DRAG: AGRICULTURAL LOAN CHARGE-OFFS",
+   "DRAGR: AGRICULTURAL LOAN CHARGE-OFFS RATIO",
+   "DRAGQ: AGRICULTURAL LOAN CHARGE-OFFS QUARTERLY",
+   "DRAGQR: AGRICULTURAL LOAN CHARGE-OFFS QUARTERLY RATIO",
+   "DRAGSM: AG LOAN CHARGE-OFFS*SMALL BKS",
+   "DRAGSMR: AG LOAN CHARGE-OFFS*SMALL BKS RATIO",
+   "DRAGSMQ: AG LOAN CHARGE-OFFS*SMALL BKS QUARTERLY",
+   "DRAGSMQR: AG LOAN CHARGE-OFFS*SMALL BKS QUARTERLY RATIO",
+   "DRAUTO: AUTO LOANS - CHARGE-OFFS",
+   "DRAUTOR: AUTO LOANS - CHARGE-OFFS RATIO",
+   "DRAUTOQ: AUTO LOANS - CHARGE-OFFS QUARTERLY",
+   "DRAUTOQR: AUTO LOANS - CHARGE-OFFS QUARTERLY RATIO",
+   "DRCI: COMMERCIAL LOAN CHARGE-OFFS",
+   "DRCIR: COMMERCIAL LOAN CHARGE-OFFS RATIO",
+   "DRCIQ: COMMERCIAL LOAN CHARGE-OFFS QUARTERLY"
+  ],
+  "fair value": [
+   "SCHF: TOTAL HELD-TO-MATURITY AT FAIR VALUE SECURITIES ON A CONSOLIDATED BASIS",
+   "SCSNHAF: STRUCTURED NOTES-FAIR VALUE",
+   "SCSNHAFR: STRUCTURED NOTES-FAIR VALUE RATIO"
+  ],
+  "core deposits": [
+   "COREDEP: CORE DEPOSITS",
+   "COREDEPR: CORE DEPOSITS RATIO",
+   "IDLNCORR: NET LOANS AND LEASES TO CORE DEPOSITS RATIO"
+  ],
+  "large time deposits": []
+ },
+ "failures": {
+  "rows": 4120,
+  "columns": [
+   "RESDATE",
+   "QBFDEP",
+   "BIDCITY",
+   "BIDSTATE",
+   "CLOSCD",
+   "PSTALP",
+   "BSTATUS",
+   "COMMENTS",
+   "CITYST",
+   "RESTYPE",
+   "COSTMOSTRECENTASOF",
+   "URL",
+   "PTRDATE",
+   "COST",
+   "QBFASSET",
+   "UNINSDEP",
+   "TERMI",
+   "FAILYR",
+   "CHCLASS",
+   "FUND",
+   "BANKNO",
+   "BIDNAME",
+   "FIN",
+   "FAILDATE",
+   "SAVR",
+   "RESTYPE1",
+   "NAME",
+   "CHCLASS1",
+   "FSL_PROG",
+   "CITY",
+   "CERT",
+   "BRDATE",
+   "ID"
+  ],
+  "since_2000": 597,
+  "first": "1934-04-19 00:00:00",
+  "latest": "2026-11-27 00:00:00",
+  "by_year_since_2000": {
+   "2000": 7,
+   "2001": 4,
+   "2002": 11,
+   "2003": 3,
+   "2004": 4,
+   "2007": 3,
+   "2008": 30,
+   "2009": 148,
+   "2010": 157,
+   "2011": 92,
+   "2012": 51,
+   "2013": 24,
+   "2014": 18,
+   "2015": 8,
+   "2016": 5,
+   "2017": 8,
+   "2019": 4,
+   "2020": 4,
+   "2023": 5,
+   "2024": 2,
+   "2025": 2,
+   "2026": 7
+  },
+  "example": [
+   {
+    "RESDATE": "11/27/2026",
+    "QBFDEP": "5369687.0",
+    "BIDCITY": "RALEIGH",
+    "BIDSTATE": "NC",
+    "CLOSCD": "",
+    "PSTALP": "IN",
+    "BSTATUS": "",
+    "COMMENTS": "",
+    "CITYST": "EVANSVILLE, IN",
+    "RESTYPE": "FAILURE",
+    "COSTMOSTRECENTASOF": "",
+    "URL": "",
+    "PTRDATE": "0",
+    "COST": NaN,
+    "QBFASSET": "5915451.0",
+    "UNINSDEP": "",
+    "TERMI": "",
+    "FAILYR": "2026",
+    "CHCLASS": "SB",
+    "FUND": "5",
+    "BANKNO": "",
+    "BIDNAME": "FIRST-CITIZENS BANK&TRUST CO",
+    "FIN": "10556",
+    "FAILDATE": "11/27/2026",
+    "SAVR": "DIF",
+    "RESTYPE1": "PA",
+    "NAME": "UNITED FIDELITY BANK FSB",
+    "CHCLASS1": "SB",
+    "FSL_PROG": "",
+    "CITY": "EVANSVILLE",
+    "CERT": "29566.0",
+    "BRDATE": "",
+    "ID": "4120"
+   },
+   {
+    "RESDATE": "9/25/2026",
+    "QBFDEP": "685846.0",
+    "BIDCITY": "SANDY",
+    "BIDSTATE": "UT",
+    "CLOSCD": "PABNN",
+    "PSTALP": "CA",
+    "BSTATUS": "A",
+    "COMMENTS": "",
+    "CITYST": "IRVINE, CA",
+    "RESTYPE": "FAILURE",
+    "COSTMOSTRECENTASOF": "2026-09-30",
+    "URL": "",
+    "PTRDATE": "0",
+    "COST": "114106.0",
+    "QBFASSET": "736172.0",
+    "UNINSDEP": "",
+    "TERMI": "",
+    "FAILYR": "2026",
+    "CHCLASS": "SM",
+    "FUND": "5",
+    "BANKNO": "",
+    "BIDNAME": "SUNWEST BANK",
+    "FIN": "10555",
+    "FAILDATE": "9/25/2026",
+    "SAVR": "DIF",
+    "RESTYPE1": "PA",
+    "NAME": "NANO BANC",
+    "CHCLASS1": "SM",
+    "FSL_PROG": "",
+    "CITY": "IRVINE",
+    "CERT": "58590.0",
+    "BRDATE": "",
+    "ID": "4119"
+   },
+   {
+    "RESDATE": "8/21/2026",
+    "QBFDEP": "66571.0",
+    "BIDCITY": "PHILADELPHIA",
+    "BIDSTATE": "PA",
+    "CLOSCD": "TAMNN",
+    "PSTALP": "PA",
+    "BSTATUS": "A",
+    "COMMENTS": "",
+    "CITYST": "PHILADELPHIA, PA",
+    "RESTYPE": "FAILURE",
+    "COSTMOSTRECENTASOF": "2026-09-30",
+    "URL": "",
+    "PTRDATE": "0",
+    "COST": "5445.0",
+    "QBFASSET": "68444.0",
+    "UNINSDEP": "",
+    "TERMI": "",
+    "FAILYR": "2026",
+    "CHCLASS": "SI",
+    "FUND": "5",
+    "BANKNO": "",
+    "BIDNAME": "SECOND FEDERAL SAVINGS AND LOAN ASSOCIATION OF PHILADELP",
+    "FIN": "10554",
+    "FAILDATE": "8/21/2026",
+    "SAVR": "DIF",
+    "RESTYPE1": "PA",
+    "NAME": "TIOGA-FRANKLIN SAVINGS BANK",
+    "CHCLASS1": "SI",
+    "FSL_PROG": "",
+    "CITY": "PHILADELPHIA",
+    "CERT": "33802.0",
+    "BRDATE": "",
+    "ID": "4118"
+   }
+  ]
+ },
+ "targets": {
+  "svb": [
+   {
+    "CITY": "Santa Clara",
+    "ACTIVE": 0,
+    "DATEUPDT": "03/13/2023",
+    "STNAME": "California",
+    "ENDEFYMD": "03/10/2023",
+    "ASSET": 209026000,
+    "CERT": 24735,
+    "NAME": "Silicon Valley Bank",
+    "ID": "24735"
+   },
+   {
+    "RESDATE": "3/26/2023",
+    "QBFDEP": "175378000.0",
+    "BIDCITY": "RALEIGH",
+    "BIDSTATE": "NC",
+    "CLOSCD": "DTBNA",
+    "PSTALP": "CA",
+    "BSTATUS": "A",
+    "COMMENTS": "LCT not performed.  DRR will provide data when available.  Silicon Valley Bank to Silicon Valley Bridge Bank (59334)created with FIN 10542.",
+    "CITYST": "SANTA CLARA, CA",
+    "RESTYPE": "FAILURE",
+    "COSTMOSTRECENTASOF": "2026-09-30",
+    "URL": "",
+    "PTRDATE": "0",
+    "COST": "18609445.971",
+    "QBFASSET": "209026000.0",
+    "UNINSDEP": "",
+    "TERMI": "",
+    "FAILYR": "2023",
+    "CHCLASS": "SM",
+    "FUND": "5",
+    "BANKNO": "",
+    "BIDNAME": "FIRST-CITIZENS BANK & TRUST COMPANY",
+    "FIN": "10539",
+    "FAILDATE": "3/10/2023",
+    "SAVR": "DIF",
+    "RESTYPE1": "PA",
+    "NAME": "SILICON VALLEY BANK",
+    "CHCLASS1": "SM",
+    "FSL_PROG": "",
+    "CITY": "SANTA CLARA",
+    "CERT": "24735.0",
+    "BRDATE": "",
+    "ID": "4105"
+   }
+  ],
+  "signature": [
+   {
+    "CITY": "Bad Axe",
+    "ACTIVE": 0,
+    "DATEUPDT": "03/10/2015",
+    "STNAME": "Michigan",
+    "ENDEFYMD": "02/06/2015",
+    "ASSET": 230180,
+    "CERT": 10936,
+    "NAME": "Signature Bank",
+    "ID": "10936"
+   },
+   {
+    "CITY": "Haddam",
+    "ACTIVE": 0,
+    "DATEUPDT": "09/26/2012",
+    "STNAME": "Kansas",
+    "ENDEFYMD": "08/28/2012",
+    "ASSET": 5703,
+    "CERT": 15110,
+    "NAME": "Signature Bank",
+    "ID": "15110"
+   },
+   {
+    "CITY": "Dallas",
+    "ACTIVE": 0,
+    "DATEUPDT": "03/27/2013",
+    "STNAME": "Texas",
+    "ENDEFYMD": "03/22/2013",
+    "ASSET": 124120,
+    "CERT": 3148,
+    "NAME": "Signature Bank",
+    "ID": "3148"
+   },
+   {
+    "CITY": "Saint Petersburg",
+    "ACTIVE": 0,
+    "DATEUPDT": "04/12/2007",
+    "STNAME": "Florida",
+    "ENDEFYMD": "03/03/2007",
+    "ASSET": 268937,
+    "CERT": 35234,
+    "NAME": "Signature Bank",
+    "ID": "35234"
+   },
+   {
+    "CITY": "New York",
+    "ACTIVE": 0,
+    "DATEUPDT": "03/13/2023",
+    "STNAME": "New York",
+    "ENDEFYMD": "03/12/2023",
+    "ASSET": 110363650,
+    "CERT": 57053,
+    "NAME": "Signature Bank",
+    "ID": "57053"
+   },
+   {
+    "CITY": "Minnetonka",
+    "ACTIVE": 0,
+    "DATEUPDT": "03/05/2018",
+    "STNAME": "Minnesota",
+    "ENDEFYMD": "02/23/2018",
+    "ASSET": 409242,
+    "CERT": 57631,
+    "NAME": "Signature Bank",
+    "ID": "57631"
+   }
+  ],
+  "first_republic": [
+   {
+    "CITY": "Monroe",
+    "ACTIVE": 0,
+    "DATEUPDT": "09/14/2000",
+    "STNAME": "Louisiana",
+    "ENDEFYMD": "09/01/2000",
+    "ASSET": 204533,
+    "CERT": 17107,
+    "NAME": "First Republic Bank",
+    "ID": "17107"
+   },
+   {
+    "CITY": "Las Vegas",
+    "ACTIVE": 0,
+    "DATEUPDT": "10/03/2007",
+    "STNAME": "Nevada",
+    "ENDEFYMD": "09/21/2007",
+    "ASSET": 12896314,
+    "CERT": 26665,
+    "NAME": "First Republic Bank",
+    "ID": "26665"
+   },
+   {
+    "CITY": "San Francisco",
+    "ACTIVE": 0,
+    "DATEUPDT": "05/02/2023",
+    "STNAME": "California",
+    "ENDEFYMD": "05/01/2023",
+    "ASSET": 232944161,
+    "CERT": 59017,
+    "NAME": "First Republic Bank",
+    "ID": "59017"
+   },
+   {
+    "RESDATE": "5/1/2023",
+    "QBFDEP": "176436706.0",
+    "BIDCITY": "COLUMBUS",
+    "BIDSTATE": "OH",
+    "CLOSCD": "TASNN",
+    "PSTALP": "CA",
+    "BSTATUS": "A",
+    "COMMENTS": "",
+    "CITYST": "SAN FRANCISCO, CA",
+    "RESTYPE": "FAILURE",
+    "COSTMOSTRECENTASOF": "2026-09-30",
+    "URL": "",
+    "PTRDATE": "0",
+    "COST": "15174414.934",
+    "QBFASSET": "212638872.0",
+    "UNINSDEP": "",
+    "TERMI": "",
+    "FAILYR": "2023",
+    "CHCLASS": "NM",
+    "FUND": "5",
+    "BANKNO": "",
+    "BIDNAME": "JPMORGAN CHASE BANK, N.A.",
+    "FIN": "10543",
+    "FAILDATE": "5/1/2023",
+    "SAVR": "DIF",
+    "RESTYPE1": "PA",
+    "NAME": "FIRST REPUBLIC BANK",
+    "CHCLASS1": "NM",
+    "FSL_PROG": "",
+    "CITY": "SAN FRANCISCO",
+    "CERT": "59017.0",
+    "BRDATE": "",
+    "ID": "4107"
+   }
+  ]
+ },
+ "svb_sample": {
+  "cert": "24735",
+  "quarters": [
+   "20221231",
+   "20220930",
+   "20220630",
+   "20220331",
+   "20211231",
+   "20210930",
+   "20210630",
+   "20210331"
+  ],
+  "field_count": 161,
+  "wanted_present": {
+   "ASSET": 209026000,
+   "DEP": 175378000,
+   "EQ": 15456000,
+   "NETINC": 2024000,
+   "ROA": 0.9569929993881674,
+   "NIMY": 2.2338375711597145,
+   "LNLSNET": 73613000,
+   "NTLNLSR": 0.1007749737417322,
+   "NCLNLSR": 0.18720790852402053,
+   "P3ASSET": 107000,
+   "P9ASSET": 6000,
+   "NAASSET": 133000,
+   "RBC1AAJ": 7.962574261136828,
+   "RBCRWAJ": 16.050691120072567,
+   "BRO": null,
+   "LNRE": null,
+   "LNRECONS": null,
+   "LNREMULT": null,
+   "LNCI": null,
+   "SC": 117297000,
+   "SCHA": null,
+   "SCAF": null,
+   "DEPUNA": null,
+   "ELNATR": 420000,
+   "CHBAL": 12511000
+  },
+  "fields_matching": [
+   "COREDEP",
+   "DEP",
+   "DEPALLEX",
+   "DEPBEFEX",
+   "DEPCSBQ",
+   "DEPDASTR",
+   "DEPDOM",
+   "DEPFOR",
+   "DEPIDOM",
+   "DEPINS",
+   "DEPNIDOM",
+   "DEPUNINS",
+   "FDICDBSDESC",
+   "FDICSUPVDESC",
+   "FEDDESC",
+   "LNLSDEPR",
+   "LNNDEPC",
+   "LNNDEPD",
+   "LSASCDBT",
+   "OCCDISTDESC",
+   "QBPRCOMLDESC",
+   "RBC1AAJ",
+   "RBCRWAJ",
+   "SC",
+   "SPECGRPDESC"
+  ]
+ },
+ "banks_per_quarter": {
+  "20001231": 10020,
+  "20101231": 7747,
+  "20221231": 4773
+ }
+}

@@ -1,0 +1,1181 @@
+{
+ "search": {
+  "keywords": {
+   "first": 12,
+   "top_3": 16,
+   "top_6": 19,
+   "questions": 28,
+   "mrr": 0.515,
+   "ranks": {
+    "svb_withdrawals": null,
+    "svb_next_day": 3,
+    "fed_takeaways": 1,
+    "svb_uninsured_share": null,
+    "social_media": 1,
+    "fed_compensation": 5,
+    "svb_htm_shift": 1,
+    "svb_loss_estimate": 1,
+    "svb_borrowers": 1,
+    "svb_liquidity_warning": null,
+    "signature_root_cause": 1,
+    "signature_crypto": 1,
+    "signature_uninsured": null,
+    "fdic_staffing": 6,
+    "signature_loss": 9,
+    "signature_recs": null,
+    "signature_capital": 1,
+    "frb_cause": 1,
+    "frb_mortgages": 3,
+    "frb_loss": 7,
+    "frb_recs": null,
+    "frb_uninsured_vs_peers": 5,
+    "republic_first_cause": 9,
+    "republic_first_loss": 3,
+    "republic_first_brokered": 1,
+    "gao_causes": 1,
+    "gao_triggers": 2,
+    "svb_mras": 1
+   }
+  },
+  "meaning": {
+   "first": 9,
+   "top_3": 15,
+   "top_6": 18,
+   "questions": 28,
+   "mrr": 0.439,
+   "ranks": {
+    "svb_withdrawals": 1,
+    "svb_next_day": 1,
+    "fed_takeaways": 1,
+    "svb_uninsured_share": 1,
+    "social_media": null,
+    "fed_compensation": 1,
+    "svb_htm_shift": 8,
+    "svb_loss_estimate": 1,
+    "svb_borrowers": 4,
+    "svb_liquidity_warning": null,
+    "signature_root_cause": null,
+    "signature_crypto": 3,
+    "signature_uninsured": null,
+    "fdic_staffing": 1,
+    "signature_loss": null,
+    "signature_recs": 4,
+    "signature_capital": 4,
+    "frb_cause": 1,
+    "frb_mortgages": 1,
+    "frb_loss": 3,
+    "frb_recs": null,
+    "frb_uninsured_vs_peers": 3,
+    "republic_first_cause": 7,
+    "republic_first_loss": null,
+    "republic_first_brokered": 10,
+    "gao_causes": 2,
+    "gao_triggers": 3,
+    "svb_mras": 3
+   }
+  },
+  "hybrid": {
+   "first": 11,
+   "top_3": 16,
+   "top_6": 22,
+   "questions": 28,
+   "mrr": 0.523,
+   "ranks": {
+    "svb_withdrawals": 2,
+    "svb_next_day": 1,
+    "fed_takeaways": 1,
+    "svb_uninsured_share": 1,
+    "social_media": 5,
+    "fed_compensation": 2,
+    "svb_htm_shift": 5,
+    "svb_loss_estimate": 1,
+    "svb_borrowers": 1,
+    "svb_liquidity_warning": null,
+    "signature_root_cause": 3,
+    "signature_crypto": 1,
+    "signature_uninsured": null,
+    "fdic_staffing": null,
+    "signature_loss": 8,
+    "signature_recs": null,
+    "signature_capital": 1,
+    "frb_cause": 1,
+    "frb_mortgages": 1,
+    "frb_loss": 4,
+    "frb_recs": null,
+    "frb_uninsured_vs_peers": 4,
+    "republic_first_cause": 4,
+    "republic_first_loss": 5,
+    "republic_first_brokered": 1,
+    "gao_causes": 2,
+    "gao_triggers": 3,
+    "svb_mras": 1
+   }
+  },
+  "rerank": {
+   "first": 17,
+   "top_3": 22,
+   "top_6": 24,
+   "questions": 28,
+   "mrr": 0.696,
+   "ranks": {
+    "svb_withdrawals": 1,
+    "svb_next_day": 1,
+    "fed_takeaways": 1,
+    "svb_uninsured_share": 1,
+    "social_media": 1,
+    "fed_compensation": 1,
+    "svb_htm_shift": 6,
+    "svb_loss_estimate": 1,
+    "svb_borrowers": 1,
+    "svb_liquidity_warning": null,
+    "signature_root_cause": 1,
+    "signature_crypto": 1,
+    "signature_uninsured": null,
+    "fdic_staffing": 2,
+    "signature_loss": 6,
+    "signature_recs": 1,
+    "signature_capital": 1,
+    "frb_cause": 1,
+    "frb_mortgages": 1,
+    "frb_loss": 3,
+    "frb_recs": null,
+    "frb_uninsured_vs_peers": 3,
+    "republic_first_cause": 1,
+    "republic_first_loss": null,
+    "republic_first_brokered": 1,
+    "gao_causes": 1,
+    "gao_triggers": 2,
+    "svb_mras": 2
+   }
+  }
+ },
+ "answers": {
+  "passed": 30,
+  "questions": 33,
+  "answerable_passed": "25/28",
+  "not_covered_passed": "5/5",
+  "errors": 0,
+  "search_method": "rerank (hybrid top 30, re-ordered by a cross-encoder), each passage + the next one",
+  "average_seconds": 5.5,
+  "details": {
+   "svb_withdrawals": {
+    "question": "How much money did customers pull out of SVB on March 9, 2023?",
+    "passed": true,
+    "problems": [],
+    "answer": "On March 9, 2023, customers withdrew $42 billion from Silicon Valley Bank [1][2][5]. This amount represented nearly 25 percent of the bank's $166 billion in total deposits [1][2].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "Federal Reserve OIG: Material Loss Review of Silicon Valley Bank (September 2023)",
+      "page": "15-16",
+      "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.pdf",
+      "doc_id": "fed_oig_svb"
+     },
+     {
+      "n": 2,
+      "title": "Federal Reserve OIG: Material Loss Review of Silicon Valley Bank (September 2023)",
+      "page": 15,
+      "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.pdf",
+      "doc_id": "fed_oig_svb"
+     },
+     {
+      "n": 5,
+      "title": "FDIC: Supervision of Signature Bank (April 2023)",
+      "page": 16,
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23033a.pdf",
+      "doc_id": "fdic_signature_review"
+     }
+    ],
+    "seconds": 3.46,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "svb_next_day": {
+    "question": "How large were the withdrawal requests lined up for the day SVB was closed?",
+    "passed": true,
+    "problems": [],
+    "answer": "On March 10, 2023, the day Silicon Valley Bank (SVB) was closed, the bank had $100 billion in pending withdrawal requests [1][5][6]. SVB was unable to meet these requests, leading the California Department of Financial Protection and Innovation (CDFPI) to take possession of the bank and appoint the FDIC as receiver [1][5][6].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "Federal Reserve OIG: Material Loss Review of Silicon Valley Bank (September 2023)",
+      "page": "15-16",
+      "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.pdf",
+      "doc_id": "fed_oig_svb"
+     },
+     {
+      "n": 5,
+      "title": "Federal Reserve OIG: Material Loss Review of Silicon Valley Bank (September 2023)",
+      "page": 29,
+      "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.pdf",
+      "doc_id": "fed_oig_svb"
+     },
+     {
+      "n": 6,
+      "title": "Federal Reserve OIG: Material Loss Review of Silicon Valley Bank (September 2023)",
+      "page": 15,
+      "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.pdf",
+      "doc_id": "fed_oig_svb"
+     }
+    ],
+    "seconds": 1.93,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "fed_takeaways": {
+    "question": "What are the main takeaways of the Federal Reserve's own review of Silicon Valley Bank?",
+    "passed": true,
+    "problems": [],
+    "answer": "The Federal Reserve’s review of Silicon Valley Bank’s failure identifies four key takeaways:\n\n1.  The bank’s board of directors and management failed to manage their risks, including foundational managerial weaknesses, a highly concentrated business model, and a reliance on uninsured deposits [1][2][3].\n2.  Supervisors did not fully appreciate the extent of the bank's vulnerabilities as it grew in size and complexity [2][6].\n3.  When supervisors identified vulnerabilities, they did not take sufficient steps to ensure the bank fixed those problems quickly enough [2][5].\n4.  The Federal Reserve’s tailoring approach in response to the Economic Growth, Regulatory Relief, and Consumer Protection Act (EGRRCPA), combined with a shift in supervisory policy, impeded effective supervision by reducing standards and promoting a less assertive approach [2][4].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "Federal Reserve: Review of the Supervision and Regulation of Silicon Valley Bank (April 2023)",
+      "page": 7,
+      "url": "https://www.federalreserve.gov/publications/files/svb-review-20230428.pdf",
+      "doc_id": "fed_svb_review"
+     },
+     {
+      "n": 2,
+      "title": "Federal Reserve: Review of the Supervision and Regulation of Silicon Valley Bank (April 2023)",
+      "page": "1-2",
+      "url": "https://www.federalreserve.gov/publications/files/svb-review-20230428.pdf",
+      "doc_id": "fed_svb_review"
+     },
+     {
+      "n": 3,
+      "title": "Federal Reserve: Review of the Supervision and Regulation of Silicon Valley Bank (April 2023)",
+      "page": "16-17",
+      "url": "https://www.federalreserve.gov/publications/files/svb-review-20230428.pdf",
+      "doc_id": "fed_svb_review"
+     },
+     {
+      "n": 4,
+      "title": "Federal Reserve: Review of the Supervision and Regulation of Silicon Valley Bank (April 2023)",
+      "page": 9,
+      "url": "https://www.federalreserve.gov/publications/files/svb-review-20230428.pdf",
+      "doc_id": "fed_svb_review"
+     },
+     {
+      "n": 5,
+      "title": "Federal Reserve: Review of the Supervision and Regulation of Silicon Valley Bank (April 2023)",
+      "page": "21-22",
+      "url": "https://www.federalreserve.gov/publications/files/svb-review-20230428.pdf",
+      "doc_id": "fed_svb_review"
+     },
+     {
+      "n": 6,
+      "title": "Federal Reserve: Review of the Supervision and Regulation of Silicon Valley Bank (April 2023)",
+      "page": "20-21",
+      "url": "https://www.federalreserve.gov/publications/files/svb-review-20230428.pdf",
+      "doc_id": "fed_svb_review"
+     }
+    ],
+    "seconds": 2.14,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "svb_uninsured_share": {
+    "question": "What share of SVB's deposits were uninsured at the end of 2022, according to the Federal Reserve's reports?",
+    "passed": true,
+    "problems": [],
+    "answer": "As of year-end 2022, approximately 94 percent of Silicon Valley Bank's total deposits were uninsured, according to Federal Reserve Office of Inspector General reports [1][2]. One report specifies that the figure was over 94 percent [1].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "Federal Reserve OIG: Material Loss Review of Silicon Valley Bank (September 2023)",
+      "page": 9,
+      "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.pdf",
+      "doc_id": "fed_oig_svb"
+     },
+     {
+      "n": 2,
+      "title": "Federal Reserve OIG: Material Loss Review of Silicon Valley Bank (September 2023)",
+      "page": 13,
+      "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.pdf",
+      "doc_id": "fed_oig_svb"
+     }
+    ],
+    "seconds": 3.37,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "social_media": {
+    "question": "Why did the run on SVB happen so much faster than older bank runs?",
+    "passed": true,
+    "problems": [],
+    "answer": "The run on SVB occurred at a remarkable pace due to the combination of social media, technology, and a highly networked, concentrated depositor base [1]. Social media enabled depositors to instantly spread concerns about the bank, while technology allowed for immediate withdrawals of funding [1]. This dynamic was further accelerated by ties among cash-constrained tech and venture capital-backed firms, which reinforced the run [4].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "Federal Reserve: Review of the Supervision and Regulation of Silicon Valley Bank (April 2023)",
+      "page": 2,
+      "url": "https://www.federalreserve.gov/publications/files/svb-review-20230428.pdf",
+      "doc_id": "fed_svb_review"
+     },
+     {
+      "n": 4,
+      "title": "Federal Reserve: Review of the Supervision and Regulation of Silicon Valley Bank (April 2023)",
+      "page": 38,
+      "url": "https://www.federalreserve.gov/publications/files/svb-review-20230428.pdf",
+      "doc_id": "fed_svb_review"
+     }
+    ],
+    "seconds": 2.96,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "fed_compensation": {
+    "question": "What did the Fed say about how SVB's managers were paid?",
+    "passed": true,
+    "problems": [],
+    "answer": "The Federal Reserve stated that SVB’s senior management was not compensated to manage the bank’s risk, and consequently, they did not do so effectively [1]. The Fed noted that management responded to the incentives approved by the board of directors, and it recommended that the Federal Reserve consider setting tougher minimum standards for incentive compensation programs [1].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "Federal Reserve: Review of the Supervision and Regulation of Silicon Valley Bank (April 2023)",
+      "page": 4,
+      "url": "https://www.federalreserve.gov/publications/files/svb-review-20230428.pdf",
+      "doc_id": "fed_svb_review"
+     }
+    ],
+    "seconds": 3.47,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "svb_htm_shift": {
+    "question": "When did SVB start moving its bond portfolio into held-to-maturity securities?",
+    "passed": false,
+    "problems": [
+     "said Not covered but the answer is in the documents",
+     "answer is missing '2021'",
+     "didn't cite the right document"
+    ],
+    "answer": "Not covered: the documents don't answer this. The provided passages do state that SVB invested a large portion of its deposit influx into held-to-maturity securities during a period of low interest rates [1][5].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "Federal Reserve OIG: Material Loss Review of Silicon Valley Bank (September 2023)",
+      "page": 9,
+      "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.pdf",
+      "doc_id": "fed_oig_svb"
+     },
+     {
+      "n": 5,
+      "title": "Federal Reserve OIG: Material Loss Review of Silicon Valley Bank (September 2023)",
+      "page": 2,
+      "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.pdf",
+      "doc_id": "fed_oig_svb"
+     }
+    ],
+    "seconds": 5.02,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "svb_loss_estimate": {
+    "question": "What was the FDIC's revised estimate of the loss from SVB's failure?",
+    "passed": true,
+    "problems": [],
+    "answer": "The FDIC initially estimated the loss to the Deposit Insurance Fund from Silicon Valley Bank's failure at approximately $20 billion [2]. In May 2023, the agency revised this estimate to approximately $16.1 billion [1][2].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "Federal Reserve OIG: Material Loss Review of Silicon Valley Bank (September 2023)",
+      "page": "10-11",
+      "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.pdf",
+      "doc_id": "fed_oig_svb"
+     },
+     {
+      "n": 2,
+      "title": "Federal Reserve OIG: Material Loss Review of Silicon Valley Bank (September 2023)",
+      "page": 10,
+      "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.pdf",
+      "doc_id": "fed_oig_svb"
+     }
+    ],
+    "seconds": 2.54,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "svb_borrowers": {
+    "question": "Which industries were SVB's borrowers mostly in, according to its annual report?",
+    "passed": true,
+    "problems": [],
+    "answer": "According to SVB's 2022 annual report, most of its borrowers resided in the technology, life science, and healthcare industry sectors [1][6]. The bank also lent to premium wineries and vineyards through its Wine Division [1][6]. Additionally, SVB provided loans to individual investors, executives, entrepreneurs, and other influencers in the innovation economy [1][3].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "SVB Financial Group: 2022 Annual Report (Form 10-K), Risk Factors section (filed February 2023)",
+      "page": 4,
+      "url": "https://www.sec.gov/Archives/edgar/data/719739/000071973923000021/sivb-20221231.htm",
+      "doc_id": "svb_10k_2022"
+     },
+     {
+      "n": 3,
+      "title": "SVB Financial Group: 2022 Annual Report (Form 10-K), Risk Factors section (filed February 2023)",
+      "page": 4,
+      "url": "https://www.sec.gov/Archives/edgar/data/719739/000071973923000021/sivb-20221231.htm",
+      "doc_id": "svb_10k_2022"
+     },
+     {
+      "n": 6,
+      "title": "SVB Financial Group: 2022 Annual Report (Form 10-K), Risk Factors section (filed February 2023)",
+      "page": 4,
+      "url": "https://www.sec.gov/Archives/edgar/data/719739/000071973923000021/sivb-20221231.htm",
+      "doc_id": "svb_10k_2022"
+     }
+    ],
+    "seconds": 7.27,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "svb_liquidity_warning": {
+    "question": "Did SVB warn its investors about liquidity risk before it failed?",
+    "passed": false,
+    "problems": [
+     "said Not covered but the answer is in the documents",
+     "didn't cite the right document"
+    ],
+    "answer": "Not covered: the documents do not answer whether SVB warned its investors about liquidity risk. The provided passages focus on SVB's internal management failures, supervisory findings by the Federal Reserve and FRBSF, and the bank's ineffective communication regarding its capital-raising plan [1][3][5][6].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "GAO: Preliminary Review of Agency Actions Related to March 2023 Bank Failures (April 2023)",
+      "page": 21,
+      "url": "https://www.gao.gov/assets/820/819616.pdf",
+      "doc_id": "gao_2023_failures"
+     },
+     {
+      "n": 3,
+      "title": "Federal Reserve OIG: Material Loss Review of Silicon Valley Bank (September 2023)",
+      "page": 2,
+      "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.pdf",
+      "doc_id": "fed_oig_svb"
+     },
+     {
+      "n": 5,
+      "title": "GAO: Preliminary Review of Agency Actions Related to March 2023 Bank Failures (April 2023)",
+      "page": "21-22",
+      "url": "https://www.gao.gov/assets/820/819616.pdf",
+      "doc_id": "gao_2023_failures"
+     },
+     {
+      "n": 6,
+      "title": "Federal Reserve: Review of the Supervision and Regulation of Silicon Valley Bank (April 2023)",
+      "page": 17,
+      "url": "https://www.federalreserve.gov/publications/files/svb-review-20230428.pdf",
+      "doc_id": "fed_svb_review"
+     }
+    ],
+    "seconds": 2.32,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "signature_root_cause": {
+    "question": "What was the root cause of Signature Bank's failure?",
+    "passed": true,
+    "problems": [],
+    "answer": "The root cause of Signature Bank's failure was poor management [1][5][6]. Specifically, the bank's board and management pursued rapid, unrestrained growth without developing adequate risk management practices and controls appropriate for the institution's size, complexity, and risk profile [1][5][6]. Additionally, management failed to prioritize good corporate governance, did not always address FDIC supervisory recommendations in a timely manner, and failed to understand the risks associated with its reliance on crypto industry deposits [1][5][6]. While the proximate cause was illiquidity triggered by contagion from the failures of Silvergate and Silicon Valley Bank, the bank's lack of preparation and poor governance left it unable to manage its liquidity during that stress [1][3][4][5][6].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "FDIC: Supervision of Signature Bank (April 2023)",
+      "page": "3-4",
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23033a.pdf",
+      "doc_id": "fdic_signature_review"
+     },
+     {
+      "n": 3,
+      "title": "FDIC: Supervision of Signature Bank (April 2023)",
+      "page": 17,
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23033a.pdf",
+      "doc_id": "fdic_signature_review"
+     },
+     {
+      "n": 4,
+      "title": "FDIC OIG: Material Loss Review of Signature Bank of New York (October 2023)",
+      "page": 18,
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2023-10/EVAL-24-02.pdf",
+      "doc_id": "fdic_oig_signature"
+     },
+     {
+      "n": 5,
+      "title": "FDIC: Supervision of Signature Bank (April 2023)",
+      "page": 8,
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23033a.pdf",
+      "doc_id": "fdic_signature_review"
+     },
+     {
+      "n": 6,
+      "title": "FDIC: Supervision of Signature Bank (April 2023)",
+      "page": 3,
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23033a.pdf",
+      "doc_id": "fdic_signature_review"
+     }
+    ],
+    "seconds": 1.97,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "signature_crypto": {
+    "question": "How did the crypto industry contribute to Signature Bank's problems?",
+    "passed": true,
+    "problems": [],
+    "answer": "Signature Bank’s significant concentration of digital asset clients exposed the bank to liquidity, reputation, and regulatory risks [1][5]. When the \"crypto winter\" hit in 2022, the bank experienced deposit outflows, with digital asset-related deposits accounting for 62 percent of the total 2022 outflow [1][4]. The bank suffered from contagion and increased market scrutiny following the failures of crypto-related entities like FTX and the self-liquidation of Silvergate [1][3][5][6]. Furthermore, the marketplace perception of SBNY as a \"crypto bank\" led to increased scrutiny and contributed to the run on the bank [1][3].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "FDIC: Supervision of Signature Bank (April 2023)",
+      "page": "14-15",
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23033a.pdf",
+      "doc_id": "fdic_signature_review"
+     },
+     {
+      "n": 3,
+      "title": "FDIC OIG: Material Loss Review of Signature Bank of New York (October 2023)",
+      "page": "46-47",
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2023-10/EVAL-24-02.pdf",
+      "doc_id": "fdic_oig_signature"
+     },
+     {
+      "n": 4,
+      "title": "FDIC: Supervision of Signature Bank (April 2023)",
+      "page": 8,
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23033a.pdf",
+      "doc_id": "fdic_signature_review"
+     },
+     {
+      "n": 5,
+      "title": "FDIC: Supervision of Signature Bank (April 2023)",
+      "page": 14,
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23033a.pdf",
+      "doc_id": "fdic_signature_review"
+     },
+     {
+      "n": 6,
+      "title": "GAO: Preliminary Review of Agency Actions Related to March 2023 Bank Failures (April 2023)",
+      "page": 23,
+      "url": "https://www.gao.gov/assets/820/819616.pdf",
+      "doc_id": "gao_2023_failures"
+     }
+    ],
+    "seconds": 8.15,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "signature_uninsured": {
+    "question": "What share of Signature Bank's deposits were uninsured shortly before it failed?",
+    "passed": true,
+    "problems": [],
+    "answer": "As of December 31, 2022, 89.7 percent of Signature Bank's deposits were uninsured [1]. Earlier in 2022, the bank reported uninsured deposit percentages of 91.0 percent (September 30), 91.4 percent (June 30), and 92.2 percent (March 31) [1].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "FDIC OIG: Material Loss Review of Signature Bank of New York (October 2023)",
+      "page": "22-23",
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2023-10/EVAL-24-02.pdf",
+      "doc_id": "fdic_oig_signature"
+     }
+    ],
+    "seconds": 5.74,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "fdic_staffing": {
+    "question": "Was the FDIC's New York office short of large-bank examiners?",
+    "passed": true,
+    "problems": [],
+    "answer": "Yes, the FDIC's New York Regional Office (NYRO) experienced persistent staffing shortages within its large financial institution (LFI) examiner ranks [2]. Since 2020, an average of 40 percent of these LFI positions were either vacant or filled by temporary staff [2]. The office also struggled to fill critical Examiner-in-Charge (EIC) roles and often filled only one of multiple advertised team vacancies due to a lack of qualified applicants or interest [1].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "FDIC: Supervision of Signature Bank (April 2023)",
+      "page": "37-38",
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23033a.pdf",
+      "doc_id": "fdic_signature_review"
+     },
+     {
+      "n": 2,
+      "title": "FDIC: Supervision of Signature Bank (April 2023)",
+      "page": 5,
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23033a.pdf",
+      "doc_id": "fdic_signature_review"
+     }
+    ],
+    "seconds": 6.11,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "signature_loss": {
+    "question": "How much did Signature Bank's failure cost the Deposit Insurance Fund?",
+    "passed": true,
+    "problems": [],
+    "answer": "The estimated cost of Signature Bank's failure to the Deposit Insurance Fund varies across the provided documents. As of March 19, 2023, the FDIC estimated the cost to be approximately $2.5 billion [2][3]. However, as of April 28, 2023, the FDIC recorded a final estimated loss of $2.4 billion [6].",
+    "sources": [
+     {
+      "n": 2,
+      "title": "FDIC: Supervision of Signature Bank (April 2023)",
+      "page": 3,
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23033a.pdf",
+      "doc_id": "fdic_signature_review"
+     },
+     {
+      "n": 3,
+      "title": "GAO: Preliminary Review of Agency Actions Related to March 2023 Bank Failures (April 2023)",
+      "page": 7,
+      "url": "https://www.gao.gov/assets/820/819616.pdf",
+      "doc_id": "gao_2023_failures"
+     },
+     {
+      "n": 6,
+      "title": "FDIC OIG: Material Loss Review of Signature Bank of New York (October 2023)",
+      "page": 12,
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2023-10/EVAL-24-02.pdf",
+      "doc_id": "fdic_oig_signature"
+     }
+    ],
+    "seconds": 7.31,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "signature_recs": {
+    "question": "How many recommendations did the inspector general make after reviewing Signature Bank's failure?",
+    "passed": true,
+    "problems": [],
+    "answer": "The inspector general's report contained six recommendations intended to improve the FDIC’s supervision processes and its ability to apply effective forward-looking supervision [1][4]. These recommendations included training examination staff on the timely escalation of supervisory concerns, evaluating and improving existing guidance, reassessing examination staffing strategies, and implementing metrics for supervising large banks [1]. Additionally, the recommendations included reevaluating guidance regarding deposit stability and liquidity stress testing [1].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "FDIC OIG: Material Loss Review of Signature Bank of New York (October 2023)",
+      "page": "5-6",
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2023-10/EVAL-24-02.pdf",
+      "doc_id": "fdic_oig_signature"
+     },
+     {
+      "n": 4,
+      "title": "FDIC OIG: Material Loss Review of Signature Bank of New York (October 2023)",
+      "page": 3,
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2023-10/EVAL-24-02.pdf",
+      "doc_id": "fdic_oig_signature"
+     }
+    ],
+    "seconds": 6.94,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "signature_capital": {
+    "question": "Was Signature Bank considered well capitalized by regulators?",
+    "passed": true,
+    "problems": [],
+    "answer": "Yes, the FDIC determined that Signature Bank was well capitalized throughout each examination cycle based on defined capital measures [1]. Consequently, the FDIC did not take any action regarding Prompt Corrective Action (PCA) requirements for the bank [1][2].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "FDIC OIG: Material Loss Review of Signature Bank of New York (October 2023)",
+      "page": "49-50",
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2023-10/EVAL-24-02.pdf",
+      "doc_id": "fdic_oig_signature"
+     },
+     {
+      "n": 2,
+      "title": "FDIC OIG: Material Loss Review of Signature Bank of New York (October 2023)",
+      "page": 3,
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2023-10/EVAL-24-02.pdf",
+      "doc_id": "fdic_oig_signature"
+     }
+    ],
+    "seconds": 6.48,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "frb_cause": {
+    "question": "What caused First Republic Bank to fail?",
+    "passed": true,
+    "problems": [],
+    "answer": "The proximate cause of First Republic Bank's failure was the contagion effect from the failures of Silvergate Bank, SVB, and Signature Bank, which triggered a loss of confidence and a run on deposits [1][3]. This run on deposits exposed vulnerabilities in the bank's business strategy, specifically a concentration of uninsured deposits and sensitivity to interest rate risk in a rising rate environment [2][3]. These factors created a significant asset/liability mismatch and fair value declines on long-duration loans, which limited the bank's liquidity [2][3]. Ultimately, a second run on deposits following the bank's Q1 2023 earnings release left it with insufficient liquidity to meet outflows, leading to its closure [1][3].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "FDIC OIG: Material Loss Review of First Republic Bank (November 2023)",
+      "page": 19,
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2023-12/EVAL-24-03.pdf",
+      "doc_id": "fdic_oig_first_republic"
+     },
+     {
+      "n": 2,
+      "title": "FDIC OIG: Material Loss Review of First Republic Bank (November 2023)",
+      "page": "4-5",
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2023-12/EVAL-24-03.pdf",
+      "doc_id": "fdic_oig_first_republic"
+     },
+     {
+      "n": 3,
+      "title": "FDIC OIG: Material Loss Review of First Republic Bank (November 2023)",
+      "page": 19,
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2023-12/EVAL-24-03.pdf",
+      "doc_id": "fdic_oig_first_republic"
+     }
+    ],
+    "seconds": 5.36,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "frb_mortgages": {
+    "question": "What kind of home loans was First Republic known for making?",
+    "passed": true,
+    "problems": [],
+    "answer": "First Republic's primary loan product was single-family residential (SFR) loans, which were secured by 1-4 family residential properties [1][3]. These loans included nonconforming jumbo mortgages with interest-only repayment terms [1][4]. By 2021, 61 percent of the bank's SFR loans were interest-only [3]. The bank used these loans to acquire high-net-worth customers and expand banking relationships [1][3].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "FDIC: Supervision of First Republic Bank (September 2023)",
+      "page": 3,
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23073a.pdf",
+      "doc_id": "fdic_first_republic_review"
+     },
+     {
+      "n": 3,
+      "title": "FDIC: Supervision of First Republic Bank (September 2023)",
+      "page": 11,
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23073a.pdf",
+      "doc_id": "fdic_first_republic_review"
+     },
+     {
+      "n": 4,
+      "title": "FDIC: Supervision of First Republic Bank (September 2023)",
+      "page": 9,
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23073a.pdf",
+      "doc_id": "fdic_first_republic_review"
+     }
+    ],
+    "seconds": 6.9,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "frb_loss": {
+    "question": "How much did First Republic's failure cost the Deposit Insurance Fund?",
+    "passed": true,
+    "problems": [],
+    "answer": "As of May 1, 2023, the FDIC estimated the cost of First Republic’s failure to the Deposit Insurance Fund (DIF) to be approximately $13 billion [1][2]. However, the FDIC later recorded a loss of $15.6 billion associated with the failure as of May 31, 2023 [2][3][4]. This $2.6 billion increase from the initial estimate was largely due to an increase in insured deposits between the April 13, 2023, balance sheet information and the May 1, 2023, date of failure [3]. The exact final cost will be determined when the FDIC terminates the receivership [1][2].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "FDIC: Supervision of First Republic Bank (September 2023)",
+      "page": 3,
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23073a.pdf",
+      "doc_id": "fdic_first_republic_review"
+     },
+     {
+      "n": 2,
+      "title": "FDIC: Supervision of First Republic Bank (September 2023)",
+      "page": 7,
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23073a.pdf",
+      "doc_id": "fdic_first_republic_review"
+     },
+     {
+      "n": 3,
+      "title": "FDIC: Supervision of First Republic Bank (September 2023)",
+      "page": "7-8",
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23073a.pdf",
+      "doc_id": "fdic_first_republic_review"
+     },
+     {
+      "n": 4,
+      "title": "FDIC: Supervision of First Republic Bank (September 2023)",
+      "page": "3-4",
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23073a.pdf",
+      "doc_id": "fdic_first_republic_review"
+     }
+    ],
+    "seconds": 7.47,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "frb_recs": {
+    "question": "How many recommendations are in the inspector general's review of First Republic?",
+    "passed": true,
+    "problems": [],
+    "answer": "The inspector general's Material Loss Review of First Republic Bank contains 11 recommendations intended to improve the FDIC's supervision processes [2].",
+    "sources": [
+     {
+      "n": 2,
+      "title": "FDIC OIG: Material Loss Review of First Republic Bank (November 2023)",
+      "page": 3,
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2023-12/EVAL-24-03.pdf",
+      "doc_id": "fdic_oig_first_republic"
+     }
+    ],
+    "seconds": 2.04,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "frb_uninsured_vs_peers": {
+    "question": "How did First Republic's uninsured deposits compare with similar banks?",
+    "passed": true,
+    "problems": [],
+    "answer": "First Republic had a greater percentage of uninsured deposits than a majority of its peer banks [4][5]. However, unlike SVB and SBNY, First Republic's uninsured deposits were not concentrated among a small group of customers with large balances [4][5]. A GAO report noted that the median uninsured deposits to total assets percentage for a group of peer banks ranged from 31 to 41 percent from 2018 through 2022 [3].",
+    "sources": [
+     {
+      "n": 3,
+      "title": "FDIC: Supervision of First Republic Bank (September 2023)",
+      "page": 12,
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23073a.pdf",
+      "doc_id": "fdic_first_republic_review"
+     },
+     {
+      "n": 4,
+      "title": "FDIC OIG: Material Loss Review of First Republic Bank (November 2023)",
+      "page": 25,
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2023-12/EVAL-24-03.pdf",
+      "doc_id": "fdic_oig_first_republic"
+     },
+     {
+      "n": 5,
+      "title": "FDIC OIG: Material Loss Review of First Republic Bank (November 2023)",
+      "page": "24-25",
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2023-12/EVAL-24-03.pdf",
+      "doc_id": "fdic_oig_first_republic"
+     }
+    ],
+    "seconds": 6.75,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "republic_first_cause": {
+    "question": "What directly caused Republic First Bank to fail in 2024?",
+    "passed": true,
+    "problems": [],
+    "answer": "The direct cause of Republic First Bank's failure was the bank's assertion on April 25, 2024, that it no longer had the ability to hold its held-to-maturity (HTM) debt securities to maturity [1][3]. This required the bank to reclassify these as available-for-sale (AFS) securities and recognize unrealized losses in its net income [1][3]. These recognized losses decreased retained earnings, which caused the bank to become critically undercapitalized [1][3]. The bank's management made this assertion because they projected insufficient liquidity and determined it was \"more-likely-than-not\" that they would need to sell impaired AFS securities to repay maturing advances in August 2024 [1][3].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "FDIC OIG: Material Loss Review of Republic First Bank (March 2025)",
+      "page": 19,
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2025-03/EVAL-2025-01%20Material%20Loss%20Review%20of%20Republic%20First%20Bank.pdf",
+      "doc_id": "fdic_oig_republic_first"
+     },
+     {
+      "n": 3,
+      "title": "FDIC OIG: Material Loss Review of Republic First Bank (March 2025)",
+      "page": "19-20",
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2025-03/EVAL-2025-01%20Material%20Loss%20Review%20of%20Republic%20First%20Bank.pdf",
+      "doc_id": "fdic_oig_republic_first"
+     }
+    ],
+    "seconds": 6.65,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "republic_first_loss": {
+    "question": "What was the estimated loss to the Deposit Insurance Fund from Republic First Bank?",
+    "passed": false,
+    "problems": [
+     "said Not covered but the answer is in the documents",
+     "answer is missing '667'"
+    ],
+    "answer": "Not covered: the documents don't answer this. The provided passages discuss the \"estimated cost of liquidation\" and the \"estimated claim\" associated with insured depositors for Republic First Bank, but they do not state the final estimated loss to the Deposit Insurance Fund [1].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "FDIC OIG: Material Loss Review of Republic First Bank (March 2025)",
+      "page": "44-45",
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2025-03/EVAL-2025-01%20Material%20Loss%20Review%20of%20Republic%20First%20Bank.pdf",
+      "doc_id": "fdic_oig_republic_first"
+     }
+    ],
+    "seconds": 5.73,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "republic_first_brokered": {
+    "question": "What role did brokered deposits play in the Republic First Bank review?",
+    "passed": true,
+    "problems": [],
+    "answer": "Republic First Bank used reciprocal deposits—a type of brokered deposit—to allow uninsured depositors to achieve FDIC insurance coverage, which increased the bank's insured deposits by approximately $300 million [1][6]. The FDIC approved waivers for these deposits to provide short-term stability and prevent liquidity events [3]. However, the review noted that because brokered deposits increase insured deposits, they have the potential to increase the loss to the Deposit Insurance Fund (DIF) in the event of a failure [1][5]. Consequently, the review recommended that the FDIC develop better guidance for assessing brokered deposit waiver applications for \"Adequately Capitalized\" institutions to minimize these risks [2][4].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "FDIC OIG: Material Loss Review of Republic First Bank (March 2025)",
+      "page": "3-4",
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2025-03/EVAL-2025-01%20Material%20Loss%20Review%20of%20Republic%20First%20Bank.pdf",
+      "doc_id": "fdic_oig_republic_first"
+     },
+     {
+      "n": 2,
+      "title": "FDIC OIG: Material Loss Review of Republic First Bank (March 2025)",
+      "page": 45,
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2025-03/EVAL-2025-01%20Material%20Loss%20Review%20of%20Republic%20First%20Bank.pdf",
+      "doc_id": "fdic_oig_republic_first"
+     },
+     {
+      "n": 3,
+      "title": "FDIC OIG: Material Loss Review of Republic First Bank (March 2025)",
+      "page": 43,
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2025-03/EVAL-2025-01%20Material%20Loss%20Review%20of%20Republic%20First%20Bank.pdf",
+      "doc_id": "fdic_oig_republic_first"
+     },
+     {
+      "n": 4,
+      "title": "FDIC OIG: Material Loss Review of Republic First Bank (March 2025)",
+      "page": "45-46",
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2025-03/EVAL-2025-01%20Material%20Loss%20Review%20of%20Republic%20First%20Bank.pdf",
+      "doc_id": "fdic_oig_republic_first"
+     },
+     {
+      "n": 5,
+      "title": "FDIC OIG: Material Loss Review of Republic First Bank (March 2025)",
+      "page": 44,
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2025-03/EVAL-2025-01%20Material%20Loss%20Review%20of%20Republic%20First%20Bank.pdf",
+      "doc_id": "fdic_oig_republic_first"
+     },
+     {
+      "n": 6,
+      "title": "FDIC OIG: Material Loss Review of Republic First Bank (March 2025)",
+      "page": 42,
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2025-03/EVAL-2025-01%20Material%20Loss%20Review%20of%20Republic%20First%20Bank.pdf",
+      "doc_id": "fdic_oig_republic_first"
+     }
+    ],
+    "seconds": 8.39,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "gao_causes": {
+    "question": "What did GAO conclude contributed to the failures of SVB and Signature Bank?",
+    "passed": true,
+    "problems": [],
+    "answer": "The GAO concluded that risky business strategies, along with weak liquidity and risk management, contributed to the failures of Silicon Valley Bank (SVB) and Signature Bank [1][6]. Specifically, the banks grew rapidly and relied on less stable funding [1]. Additionally, regulators identified liquidity and management risks at both banks in the years prior to 2023, but failed to escalate supervisory actions in time to mitigate these key risks [3].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "GAO: Preliminary Review of Agency Actions Related to March 2023 Bank Failures (April 2023)",
+      "page": "17-18",
+      "url": "https://www.gao.gov/assets/820/819616.pdf",
+      "doc_id": "gao_2023_failures"
+     },
+     {
+      "n": 3,
+      "title": "GAO: Preliminary Review of Agency Actions Related to March 2023 Bank Failures (April 2023)",
+      "page": "23-24",
+      "url": "https://www.gao.gov/assets/820/819616.pdf",
+      "doc_id": "gao_2023_failures"
+     },
+     {
+      "n": 6,
+      "title": "GAO: Preliminary Review of Agency Actions Related to March 2023 Bank Failures (April 2023)",
+      "page": "2-3",
+      "url": "https://www.gao.gov/assets/820/819616.pdf",
+      "doc_id": "gao_2023_failures"
+     }
+    ],
+    "seconds": 4.6,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "gao_triggers": {
+    "question": "What did GAO recommend in 2011 about prompt corrective action?",
+    "passed": true,
+    "problems": [],
+    "answer": "In 2011, the GAO recommended that federal banking regulators consider adding noncapital triggers to the prompt corrective action (PCA) framework to require early and forceful regulatory actions tied to specific unsafe banking practices [1][3]. These triggers were intended to provide more advanced warning of deteriorating conditions before a bank's capital was depleted [1][3]. The GAO also recommended that regulators consider increasing the capital ratios used to place banks into the framework's capital categories, an option that regulators adopted in 2013 [1].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "GAO: Preliminary Review of Agency Actions Related to March 2023 Bank Failures (April 2023)",
+      "page": "33-34",
+      "url": "https://www.gao.gov/assets/820/819616.pdf",
+      "doc_id": "gao_2023_failures"
+     },
+     {
+      "n": 3,
+      "title": "GAO: Preliminary Review of Agency Actions Related to March 2023 Bank Failures (April 2023)",
+      "page": 2,
+      "url": "https://www.gao.gov/assets/820/819616.pdf",
+      "doc_id": "gao_2023_failures"
+     }
+    ],
+    "seconds": 3.48,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "svb_mras": {
+    "question": "Did Federal Reserve examiners raise concerns about SVB's liquidity risk management before the failure?",
+    "passed": true,
+    "problems": [],
+    "answer": "Yes, Federal Reserve examiners raised concerns about SVB's liquidity risk management multiple times before the bank's failure. In March 2019, examiners highlighted liquidity risk management concerns and issued a Matter Requiring Attention (MRA) regarding these issues [2]. In August 2021, a liquidity review raised \"serious concerns\" about how the institution managed liquidity risk [3]. Additionally, in 2021, examiners identified key deficiencies in liquidity risk management, including the modeling of deposit outflows and the testing of contingent funding plans [5].",
+    "sources": [
+     {
+      "n": 2,
+      "title": "Federal Reserve OIG: Material Loss Review of Silicon Valley Bank (September 2023)",
+      "page": 24,
+      "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.pdf",
+      "doc_id": "fed_oig_svb"
+     },
+     {
+      "n": 3,
+      "title": "GAO: Preliminary Review of Agency Actions Related to March 2023 Bank Failures (April 2023)",
+      "page": 26,
+      "url": "https://www.gao.gov/assets/820/819616.pdf",
+      "doc_id": "gao_2023_failures"
+     },
+     {
+      "n": 5,
+      "title": "GAO: Preliminary Review of Agency Actions Related to March 2023 Bank Failures (April 2023)",
+      "page": 21,
+      "url": "https://www.gao.gov/assets/820/819616.pdf",
+      "doc_id": "gao_2023_failures"
+     }
+    ],
+    "seconds": 14.43,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": false
+   },
+   "out_bitcoin": {
+    "question": "What was the price of Bitcoin on the day Signature Bank closed?",
+    "passed": true,
+    "problems": [],
+    "answer": "Not covered: the documents don't answer this. The provided documents discuss Signature Bank's liquidity position, its closure by the New York State Department of Financial Services on March 12, 2023, and the bank's business dealings with the digital assets industry [1][2][5].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "FDIC: Supervision of Signature Bank (April 2023)",
+      "page": 17,
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23033a.pdf",
+      "doc_id": "fdic_signature_review"
+     },
+     {
+      "n": 2,
+      "title": "FDIC: Supervision of Signature Bank (April 2023)",
+      "page": "62-63",
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23033a.pdf",
+      "doc_id": "fdic_signature_review"
+     },
+     {
+      "n": 5,
+      "title": "GAO: Preliminary Review of Agency Actions Related to March 2023 Bank Failures (April 2023)",
+      "page": "16-17",
+      "url": "https://www.gao.gov/assets/820/819616.pdf",
+      "doc_id": "gao_2023_failures"
+     }
+    ],
+    "seconds": 6.96,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": true
+   },
+   "out_jpm_ceo": {
+    "question": "Who is the current CEO of JPMorgan Chase?",
+    "passed": true,
+    "problems": [],
+    "answer": "Not covered: the documents don't answer this. The provided passages mention that the FDIC entered into a purchase and assumption agreement with JPMorgan Chase Bank, National Association, to assume the assets and deposits of First Republic Bank, but they do not identify the CEO of JPMorgan Chase [2].",
+    "sources": [
+     {
+      "n": 2,
+      "title": "FDIC OIG: Material Loss Review of First Republic Bank (November 2023)",
+      "page": 22,
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2023-12/EVAL-24-03.pdf",
+      "doc_id": "fdic_oig_first_republic"
+     }
+    ],
+    "seconds": 5.22,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": true
+   },
+   "out_wamu": {
+    "question": "Why did Washington Mutual fail in 2008?",
+    "passed": true,
+    "problems": [],
+    "answer": "Not covered: the documents don't answer this. The provided texts only reference the 2008 failure of Washington Mutual as a historical comparison point regarding deposit outflows and risk profiles [1][2][3].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "FDIC: Supervision of Signature Bank (April 2023)",
+      "page": "12-13",
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23033a.pdf",
+      "doc_id": "fdic_signature_review"
+     },
+     {
+      "n": 2,
+      "title": "Federal Reserve: Review of the Supervision and Regulation of Silicon Valley Bank (April 2023)",
+      "page": 18,
+      "url": "https://www.federalreserve.gov/publications/files/svb-review-20230428.pdf",
+      "doc_id": "fed_svb_review"
+     },
+     {
+      "n": 3,
+      "title": "FDIC: Supervision of Signature Bank (April 2023)",
+      "page": 12,
+      "url": "https://www.fdic.gov/news/press-releases/2023/pr23033a.pdf",
+      "doc_id": "fdic_signature_review"
+     }
+    ],
+    "seconds": 5.42,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": true
+   },
+   "out_rates": {
+    "question": "Will the Federal Reserve cut interest rates next year?",
+    "passed": true,
+    "problems": [],
+    "answer": "Not covered: the documents don't answer this. The provided documents discuss past interest rate increases implemented by the Federal Reserve between March 2022 and March 2023 [2].",
+    "sources": [
+     {
+      "n": 2,
+      "title": "FDIC OIG: Material Loss Review of First Republic Bank (November 2023)",
+      "page": 14,
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2023-12/EVAL-24-03.pdf",
+      "doc_id": "fdic_oig_first_republic"
+     }
+    ],
+    "seconds": 2.45,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": true
+   },
+   "out_malaysia": {
+    "question": "How much deposit insurance does a Malaysian bank account get?",
+    "passed": true,
+    "problems": [],
+    "answer": "Not covered: the documents don't answer this. The provided documents only discuss the FDIC’s statutorily-defined insurance limit of $250,000 per depositor, per FDIC-insured bank, per ownership category [1][2][3][5].",
+    "sources": [
+     {
+      "n": 1,
+      "title": "FDIC OIG: Material Loss Review of First Republic Bank (November 2023)",
+      "page": "24-25",
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2023-12/EVAL-24-03.pdf",
+      "doc_id": "fdic_oig_first_republic"
+     },
+     {
+      "n": 2,
+      "title": "Federal Reserve OIG: Material Loss Review of Silicon Valley Bank (September 2023)",
+      "page": "9-10",
+      "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.pdf",
+      "doc_id": "fed_oig_svb"
+     },
+     {
+      "n": 3,
+      "title": "FDIC OIG: Material Loss Review of First Republic Bank (November 2023)",
+      "page": 24,
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2023-12/EVAL-24-03.pdf",
+      "doc_id": "fdic_oig_first_republic"
+     },
+     {
+      "n": 5,
+      "title": "FDIC OIG: Material Loss Review of Signature Bank of New York (October 2023)",
+      "page": "22-23",
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2023-10/EVAL-24-02.pdf",
+      "doc_id": "fdic_oig_signature"
+     }
+    ],
+    "seconds": 11.05,
+    "model": "gemini-3.1-flash-lite",
+    "expected_not_covered": true
+   }
+  }
+ },
+ "previous_answers": {
+  "passed": 27,
+  "questions": 33,
+  "answerable_passed": "22/28",
+  "not_covered_passed": "5/5",
+  "errors": 0,
+  "average_seconds": 3.8
+ }
+}

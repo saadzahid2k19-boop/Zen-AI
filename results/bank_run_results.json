@@ -1,0 +1,1070 @@
+{
+ "signs": {
+  "uninsured_deposits": "uninsured deposits, % of deposits",
+  "unrealized_losses": "hidden bond losses, % of equity",
+  "cash_cover": "cash + sellable bonds, % of uninsured deposits",
+  "deposit_outflow": "deposits leaving (worst of: last quarter, last year)"
+ },
+ "thresholds": {
+  "uninsured_deposits": "50%+ = 1 point, 75%+ = 2",
+  "unrealized_losses": "25%+ of equity = 1, 50%+ = 2",
+  "cash_cover": "under 50% = 1, under 25% = 2",
+  "deposit_outflow": "down 5%+ in a quarter or 10%+ in a year = 1, down 10%+ in a quarter = 2",
+  "levels": "High = 5+ points, Elevated = 3-4, Low = 0-2"
+ },
+ "target_banks": {
+  "Silicon Valley Bank": {
+   "20211231": {
+    "level": "Elevated",
+    "points": 4,
+    "points_by_sign": {
+     "pts_uninsured": 2,
+     "pts_losses": 0,
+     "pts_cash_cover": 2,
+     "pts_outflow": 0
+    },
+    "values": {
+     "uninsured_deposits": 86.7,
+     "unrealized_losses": 7.6,
+     "cash_cover": 24.2,
+     "deposit_change_1q": 11.1,
+     "deposit_growth_1y": 85.5
+    }
+   },
+   "20220331": {
+    "level": "High",
+    "points": 5,
+    "points_by_sign": {
+     "pts_uninsured": 2,
+     "pts_losses": 2,
+     "pts_cash_cover": 1,
+     "pts_outflow": 0
+    },
+    "values": {
+     "uninsured_deposits": 86.3,
+     "unrealized_losses": 57.2,
+     "cash_cover": 26.3,
+     "deposit_change_1q": 4.7,
+     "deposit_growth_1y": 60.0
+    }
+   },
+   "20220630": {
+    "level": "High",
+    "points": 7,
+    "points_by_sign": {
+     "pts_uninsured": 2,
+     "pts_losses": 2,
+     "pts_cash_cover": 2,
+     "pts_outflow": 1
+    },
+    "values": {
+     "uninsured_deposits": 86.9,
+     "unrealized_losses": 85.5,
+     "cash_cover": 24.4,
+     "deposit_change_1q": -5.1,
+     "deposit_growth_1y": 28.9
+    }
+   },
+   "20220930": {
+    "level": "High",
+    "points": 6,
+    "points_by_sign": {
+     "pts_uninsured": 2,
+     "pts_losses": 2,
+     "pts_cash_cover": 1,
+     "pts_outflow": 1
+    },
+    "values": {
+     "uninsured_deposits": 86.8,
+     "unrealized_losses": 123.7,
+     "cash_cover": 25.5,
+     "deposit_change_1q": -5.9,
+     "deposit_growth_1y": 3.8
+    }
+   },
+   "20221231": {
+    "level": "High",
+    "points": 5,
+    "points_by_sign": {
+     "pts_uninsured": 2,
+     "pts_losses": 2,
+     "pts_cash_cover": 1,
+     "pts_outflow": 0
+    },
+    "values": {
+     "uninsured_deposits": 86.4,
+     "unrealized_losses": 114.4,
+     "cash_cover": 25.4,
+     "deposit_change_1q": -2.0,
+     "deposit_growth_1y": -8.4
+    }
+   }
+  },
+  "Signature Bank": {
+   "20211231": {
+    "level": "Elevated",
+    "points": 3,
+    "points_by_sign": {
+     "pts_uninsured": 2,
+     "pts_losses": 0,
+     "pts_cash_cover": 1,
+     "pts_outflow": 0
+    },
+    "values": {
+     "uninsured_deposits": 92.0,
+     "unrealized_losses": 3.6,
+     "cash_cover": 47.9,
+     "deposit_change_1q": 11.1,
+     "deposit_growth_1y": 67.6
+    }
+   },
+   "20220331": {
+    "level": "Elevated",
+    "points": 3,
+    "points_by_sign": {
+     "pts_uninsured": 2,
+     "pts_losses": 0,
+     "pts_cash_cover": 1,
+     "pts_outflow": 0
+    },
+    "values": {
+     "uninsured_deposits": 92.2,
+     "unrealized_losses": 17.2,
+     "cash_cover": 45.8,
+     "deposit_change_1q": 2.8,
+     "deposit_growth_1y": 47.6
+    }
+   },
+   "20220630": {
+    "level": "Elevated",
+    "points": 4,
+    "points_by_sign": {
+     "pts_uninsured": 2,
+     "pts_losses": 1,
+     "pts_cash_cover": 1,
+     "pts_outflow": 0
+    },
+    "values": {
+     "uninsured_deposits": 91.4,
+     "unrealized_losses": 26.8,
+     "cash_cover": 35.8,
+     "deposit_change_1q": -4.6,
+     "deposit_growth_1y": 21.7
+    }
+   },
+   "20220930": {
+    "level": "Elevated",
+    "points": 4,
+    "points_by_sign": {
+     "pts_uninsured": 2,
+     "pts_losses": 1,
+     "pts_cash_cover": 1,
+     "pts_outflow": 0
+    },
+    "values": {
+     "uninsured_deposits": 91.0,
+     "unrealized_losses": 42.7,
+     "cash_cover": 31.9,
+     "deposit_change_1q": -1.3,
+     "deposit_growth_1y": 7.5
+    }
+   },
+   "20221231": {
+    "level": "High",
+    "points": 6,
+    "points_by_sign": {
+     "pts_uninsured": 2,
+     "pts_losses": 1,
+     "pts_cash_cover": 1,
+     "pts_outflow": 2
+    },
+    "values": {
+     "uninsured_deposits": 89.7,
+     "unrealized_losses": 40.1,
+     "cash_cover": 30.8,
+     "deposit_change_1q": -13.8,
+     "deposit_growth_1y": -16.5
+    }
+   }
+  },
+  "First Republic Bank": {
+   "20211231": {
+    "level": "Elevated",
+    "points": 3,
+    "points_by_sign": {
+     "pts_uninsured": 1,
+     "pts_losses": 0,
+     "pts_cash_cover": 2,
+     "pts_outflow": 0
+    },
+    "values": {
+     "uninsured_deposits": 74.7,
+     "unrealized_losses": -6.8,
+     "cash_cover": 14.0,
+     "deposit_change_1q": 7.6,
+     "deposit_growth_1y": 36.0
+    }
+   },
+   "20220331": {
+    "level": "Elevated",
+    "points": 3,
+    "points_by_sign": {
+     "pts_uninsured": 1,
+     "pts_losses": 0,
+     "pts_cash_cover": 2,
+     "pts_outflow": 0
+    },
+    "values": {
+     "uninsured_deposits": 73.6,
+     "unrealized_losses": 11.0,
+     "cash_cover": 9.4,
+     "deposit_change_1q": 3.7,
+     "deposit_growth_1y": 26.7
+    }
+   },
+   "20220630": {
+    "level": "Elevated",
+    "points": 3,
+    "points_by_sign": {
+     "pts_uninsured": 1,
+     "pts_losses": 0,
+     "pts_cash_cover": 2,
+     "pts_outflow": 0
+    },
+    "values": {
+     "uninsured_deposits": 72.3,
+     "unrealized_losses": 24.1,
+     "cash_cover": 8.1,
+     "deposit_change_1q": 2.2,
+     "deposit_growth_1y": 23.0
+    }
+   },
+   "20220930": {
+    "level": "Elevated",
+    "points": 4,
+    "points_by_sign": {
+     "pts_uninsured": 1,
+     "pts_losses": 1,
+     "pts_cash_cover": 2,
+     "pts_outflow": 0
+    },
+    "values": {
+     "uninsured_deposits": 69.1,
+     "unrealized_losses": 35.4,
+     "cash_cover": 7.5,
+     "deposit_change_1q": 4.1,
+     "deposit_growth_1y": 18.6
+    }
+   },
+   "20221231": {
+    "level": "Elevated",
+    "points": 4,
+    "points_by_sign": {
+     "pts_uninsured": 1,
+     "pts_losses": 1,
+     "pts_cash_cover": 2,
+     "pts_outflow": 0
+    },
+    "values": {
+     "uninsured_deposits": 67.7,
+     "unrealized_losses": 30.0,
+     "cash_cover": 6.4,
+     "deposit_change_1q": 2.4,
+     "deposit_growth_1y": 12.9
+    }
+   },
+   "20230331": {
+    "level": "Elevated",
+    "points": 3,
+    "points_by_sign": {
+     "pts_uninsured": 0,
+     "pts_losses": 0,
+     "pts_cash_cover": 1,
+     "pts_outflow": 2
+    },
+    "values": {
+     "uninsured_deposits": 48.7,
+     "unrealized_losses": 24.6,
+     "cash_cover": 32.0,
+     "deposit_change_1q": -40.8,
+     "deposit_growth_1y": -35.5
+    }
+   }
+  }
+ },
+ "banks_by_level_each_december": {
+  "2000": {
+   "Elevated": 113,
+   "High": 9,
+   "Low": 9898
+  },
+  "2001": {
+   "Elevated": 152,
+   "High": 14,
+   "Low": 9565
+  },
+  "2002": {
+   "Elevated": 146,
+   "High": 8,
+   "Low": 9310
+  },
+  "2003": {
+   "Elevated": 156,
+   "High": 10,
+   "Low": 9130
+  },
+  "2004": {
+   "Elevated": 214,
+   "High": 11,
+   "Low": 8859
+  },
+  "2005": {
+   "Elevated": 299,
+   "High": 17,
+   "Low": 8622
+  },
+  "2006": {
+   "Elevated": 353,
+   "High": 8,
+   "Low": 8422
+  },
+  "2007": {
+   "Elevated": 380,
+   "High": 22,
+   "Low": 8229
+  },
+  "2008": {
+   "Elevated": 233,
+   "High": 12,
+   "Low": 8150
+  },
+  "2009": {
+   "Elevated": 75,
+   "High": 7,
+   "Low": 8021
+  },
+  "2010": {
+   "Elevated": 40,
+   "High": 2,
+   "Low": 7705
+  },
+  "2011": {
+   "Elevated": 29,
+   "High": 2,
+   "Low": 7412
+  },
+  "2012": {
+   "Elevated": 17,
+   "High": 6,
+   "Low": 7143
+  },
+  "2013": {
+   "Elevated": 54,
+   "High": 3,
+   "Low": 6837
+  },
+  "2014": {
+   "Elevated": 36,
+   "High": 4,
+   "Low": 6547
+  },
+  "2015": {
+   "Elevated": 45,
+   "High": 2,
+   "Low": 6208
+  },
+  "2016": {
+   "Elevated": 40,
+   "High": 3,
+   "Low": 5940
+  },
+  "2017": {
+   "Elevated": 45,
+   "High": 4,
+   "Low": 5689
+  },
+  "2018": {
+   "Elevated": 47,
+   "High": 1,
+   "Low": 5425
+  },
+  "2019": {
+   "Elevated": 52,
+   "High": 3,
+   "Low": 5189
+  },
+  "2020": {
+   "Elevated": 49,
+   "High": 3,
+   "Low": 5015
+  },
+  "2021": {
+   "Elevated": 65,
+   "High": 4,
+   "Low": 4835
+  },
+  "2022": {
+   "Elevated": 355,
+   "High": 21,
+   "Low": 4397
+  },
+  "2023": {
+   "Elevated": 219,
+   "High": 7,
+   "Low": 4432
+  },
+  "2024": {
+   "Elevated": 124,
+   "High": 5,
+   "Low": 4431
+  },
+  "2025": {
+   "Elevated": 79,
+   "High": 4,
+   "Low": 4328
+  }
+ },
+ "banks_by_level_20221231": {
+  "Low": 4397,
+  "Elevated": 355,
+  "High": 21
+ },
+ "high_banks_20221231": [
+  {
+   "name": "GREENE CNTY COMMERCIAL BANK",
+   "state": "NEW YORK",
+   "assets_thousands": 1120128,
+   "points": 6,
+   "failed_on": null
+  },
+  {
+   "name": "SIGNATURE BANK",
+   "state": "NEW YORK",
+   "assets_thousands": 110363650,
+   "points": 6,
+   "failed_on": "2023-03-12"
+  },
+  {
+   "name": "WASHINGTON TRUST BANK",
+   "state": "WASHINGTON",
+   "assets_thousands": 10412724,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "CASS COMMERCIAL BANK",
+   "state": "MISSOURI",
+   "assets_thousands": 1451135,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "FIRST MONTANA BANK INC",
+   "state": "MONTANA",
+   "assets_thousands": 532083,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "WSB MUNICIPAL BANK",
+   "state": "NEW YORK",
+   "assets_thousands": 167484,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "FIRST NB OF WAVERLY",
+   "state": "OHIO",
+   "assets_thousands": 224435,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "UMB BANK NATIONAL ASSN",
+   "state": "MISSOURI",
+   "assets_thousands": 38279055,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "INWOOD NATIONAL BANK",
+   "state": "TEXAS",
+   "assets_thousands": 4352084,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "BEACON BUSINESS BANK NA",
+   "state": "CALIFORNIA",
+   "assets_thousands": 148117,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "FIRST AMERICAN TRUST FSB",
+   "state": "CALIFORNIA",
+   "assets_thousands": 6685012,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "TRIAD BANK NATIONAL ASSN",
+   "state": "OKLAHOMA",
+   "assets_thousands": 199666,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "SILICON VALLEY BANK",
+   "state": "CALIFORNIA",
+   "assets_thousands": 209026000,
+   "points": 5,
+   "failed_on": "2023-03-10"
+  },
+  {
+   "name": "CENLAR FSB",
+   "state": "NEW JERSEY",
+   "assets_thousands": 1111332,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "BANKERS BANK OF KANSAS",
+   "state": "KANSAS",
+   "assets_thousands": 169842,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "JOHN DEERE FINANCIAL FSB",
+   "state": "WISCONSIN",
+   "assets_thousands": 3060083,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "AMERICAN BUSINESS BANK",
+   "state": "CALIFORNIA",
+   "assets_thousands": 3840762,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "AVIDBANK",
+   "state": "CALIFORNIA",
+   "assets_thousands": 2132295,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "CHAIN BRIDGE BANK NA",
+   "state": "VIRGINIA",
+   "assets_thousands": 1030684,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "TEXAS SECURITY BANK",
+   "state": "TEXAS",
+   "assets_thousands": 1136219,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "STIFEL TRUST CO DELAWARE NA",
+   "state": "DELAWARE",
+   "assets_thousands": 356681,
+   "points": 5,
+   "failed_on": null
+  }
+ ],
+ "banks_by_level_20230331": {
+  "Low": 4430,
+  "Elevated": 300,
+  "High": 10
+ },
+ "high_banks_20230331": [
+  {
+   "name": "AMERICAN BUSINESS BANK",
+   "state": "CALIFORNIA",
+   "assets_thousands": 3879119,
+   "points": 6,
+   "failed_on": null
+  },
+  {
+   "name": "JOHN DEERE FINANCIAL FSB",
+   "state": "WISCONSIN",
+   "assets_thousands": 3213144,
+   "points": 6,
+   "failed_on": null
+  },
+  {
+   "name": "WASHINGTON TRUST BANK",
+   "state": "WASHINGTON",
+   "assets_thousands": 10505374,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "AMALGAMATED BANK OF CHICAGO",
+   "state": "ILLINOIS",
+   "assets_thousands": 887907,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "FIRST STATE BANK",
+   "state": "NEW MEXICO",
+   "assets_thousands": 177440,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "FIRST NB OF LAKE JACKSON",
+   "state": "TEXAS",
+   "assets_thousands": 207840,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "STIFEL TRUST CO NA",
+   "state": "MISSOURI",
+   "assets_thousands": 823174,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "INWOOD NATIONAL BANK",
+   "state": "TEXAS",
+   "assets_thousands": 4312484,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "COMMERCE WEST BANK",
+   "state": "CALIFORNIA",
+   "assets_thousands": 1137935,
+   "points": 5,
+   "failed_on": null
+  },
+  {
+   "name": "GREENE CNTY COMMERCIAL BANK",
+   "state": "NEW YORK",
+   "assets_thousands": 1208522,
+   "points": 5,
+   "failed_on": null
+  }
+ ],
+ "before_2023_backtest": {
+  "High": {
+   "bank_quarters": 623,
+   "failed_within_2_years": 12,
+   "rate_percent": 1.926
+  },
+  "Elevated": {
+   "bank_quarters": 11706,
+   "failed_within_2_years": 242,
+   "rate_percent": 2.067
+  },
+  "Low": {
+   "bank_quarters": 675237,
+   "failed_within_2_years": 4265,
+   "rate_percent": 0.632
+  },
+  "all_banks_rate_percent": 0.657
+ },
+ "other_failures_since_2023": [
+  {
+   "name": "FIRST NB OF LINDSAY",
+   "failed_on": "2024-10-18",
+   "last_report": 20240930,
+   "level": "Low",
+   "points": 0,
+   "values": {
+    "uninsured_deposits": -1.6,
+    "unrealized_losses": 0.1,
+    "cash_cover": null,
+    "deposit_change_1q": 3.7,
+    "deposit_growth_1y": 17.8
+   }
+  },
+  {
+   "name": "SANTA ANNA NATIONAL BANK",
+   "failed_on": "2025-06-27",
+   "last_report": 20250331,
+   "level": "Low",
+   "points": 1,
+   "values": {
+    "uninsured_deposits": 29.5,
+    "unrealized_losses": 40.8,
+    "cash_cover": 121.4,
+    "deposit_change_1q": 1.2,
+    "deposit_growth_1y": 33.2
+   }
+  },
+  {
+   "name": "CITIZENS BANK",
+   "failed_on": "2023-11-03",
+   "last_report": 20230930,
+   "level": "Low",
+   "points": 0,
+   "values": {
+    "uninsured_deposits": 34.5,
+    "unrealized_losses": -105.6,
+    "cash_cover": 131.7,
+    "deposit_change_1q": 12.7,
+    "deposit_growth_1y": -9.2
+   }
+  },
+  {
+   "name": "SMALL BUSINESS BANK",
+   "failed_on": "2026-07-17",
+   "last_report": 20260331,
+   "level": "Low",
+   "points": 0,
+   "values": {
+    "uninsured_deposits": 9.9,
+    "unrealized_losses": 0.0,
+    "cash_cover": 141.3,
+    "deposit_change_1q": 0.9,
+    "deposit_growth_1y": -9.8
+   }
+  },
+  {
+   "name": "COMMUNITY B&T WEST GEORGIA",
+   "failed_on": "2026-05-01",
+   "last_report": 20260331,
+   "level": "Low",
+   "points": 0,
+   "values": {
+    "uninsured_deposits": 3.6,
+    "unrealized_losses": -177.9,
+    "cash_cover": 672.3,
+    "deposit_change_1q": 6.8,
+    "deposit_growth_1y": 42.6
+   }
+  },
+  {
+   "name": "HEARTLAND TRI-STATE BANK",
+   "failed_on": "2023-07-28",
+   "last_report": 20230331,
+   "level": "Low",
+   "points": 2,
+   "values": {
+    "uninsured_deposits": 26.7,
+    "unrealized_losses": 80.2,
+    "cash_cover": 186.3,
+    "deposit_change_1q": 0.1,
+    "deposit_growth_1y": 1.8
+   }
+  },
+  {
+   "name": "REPUBLIC BANK",
+   "failed_on": "2024-04-26",
+   "last_report": 20231231,
+   "level": "High",
+   "points": 5,
+   "values": {
+    "uninsured_deposits": 51.5,
+    "unrealized_losses": 406.6,
+    "cash_cover": 45.3,
+    "deposit_change_1q": -1.3,
+    "deposit_growth_1y": -12.8
+   }
+  },
+  {
+   "name": "PULASKI SAVINGS BANK",
+   "failed_on": "2025-01-17",
+   "last_report": 20240930,
+   "level": "Low",
+   "points": 0,
+   "values": {
+    "uninsured_deposits": 5.0,
+    "unrealized_losses": 0.4,
+    "cash_cover": 204.0,
+    "deposit_change_1q": -1.9,
+    "deposit_growth_1y": 0.8
+   }
+  },
+  {
+   "name": "KENTLAND FS&LA",
+   "failed_on": "2026-07-10",
+   "last_report": 20260331,
+   "level": "Low",
+   "points": 0,
+   "values": {
+    "uninsured_deposits": 2.8,
+    "unrealized_losses": 0.0,
+    "cash_cover": 202.0,
+    "deposit_change_1q": -0.9,
+    "deposit_growth_1y": 20.2
+   }
+  },
+  {
+   "name": "UNITED FIDELITY BANK FSB",
+   "failed_on": "2026-11-27",
+   "last_report": 20260930,
+   "level": "Low",
+   "points": 1,
+   "values": {
+    "uninsured_deposits": 20.1,
+    "unrealized_losses": 42.9,
+    "cash_cover": 76.6,
+    "deposit_change_1q": -4.5,
+    "deposit_growth_1y": -1.3
+   }
+  },
+  {
+   "name": "TIOGA-FRANKLIN SAVINGS BANK",
+   "failed_on": "2026-08-21",
+   "last_report": 20260630,
+   "level": "Low",
+   "points": 0,
+   "values": {
+    "uninsured_deposits": 6.4,
+    "unrealized_losses": 1.6,
+    "cash_cover": 205.7,
+    "deposit_change_1q": 0.8,
+    "deposit_growth_1y": 9.5
+   }
+  },
+  {
+   "name": "METROPOLITAN CAPITAL B&T",
+   "failed_on": "2026-01-30",
+   "last_report": 20251231,
+   "level": "Low",
+   "points": 0,
+   "values": {
+    "uninsured_deposits": 22.3,
+    "unrealized_losses": -684.7,
+    "cash_cover": 204.0,
+    "deposit_change_1q": -4.8,
+    "deposit_growth_1y": -7.3
+   }
+  },
+  {
+   "name": "NANO BANC",
+   "failed_on": "2026-09-25",
+   "last_report": 20260630,
+   "level": "Elevated",
+   "points": 3,
+   "values": {
+    "uninsured_deposits": 56.9,
+    "unrealized_losses": 2.4,
+    "cash_cover": 61.7,
+    "deposit_change_1q": -13.2,
+    "deposit_growth_1y": -14.8
+   }
+  }
+ ],
+ "latest_quarter": 20260930,
+ "latest_banks_by_level": {
+  "Low": 4157,
+  "Elevated": 123,
+  "High": 4
+ },
+ "latest_high_or_elevated_and_classic_top_5pct": [
+  {
+   "NAME": "BANK OF VICI",
+   "STNAME": "OKLAHOMA",
+   "ASSET": "25692",
+   "bank_run_points": "3",
+   "classic_percentile": "99.9",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "FIRST GUARANTY BANK",
+   "STNAME": "LOUISIANA",
+   "ASSET": "3149499",
+   "bank_run_points": "3",
+   "classic_percentile": "98.8",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "FIRST SECURITY BANK",
+   "STNAME": "OKLAHOMA",
+   "ASSET": "345732",
+   "bank_run_points": "3",
+   "classic_percentile": "98.7",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "FIRST NATIONAL BANK&TRUST CO",
+   "STNAME": "ILLINOIS",
+   "ASSET": "387211",
+   "bank_run_points": "3",
+   "classic_percentile": "98.7",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "LUMINATE BANK",
+   "STNAME": "MINNESOTA",
+   "ASSET": "609453",
+   "bank_run_points": "3",
+   "classic_percentile": "98.3",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "FIRST BANK CHICAGO",
+   "STNAME": "ILLINOIS",
+   "ASSET": "2296937",
+   "bank_run_points": "3",
+   "classic_percentile": "96.9",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "MERCHANTS COMMERCIAL BANK",
+   "STNAME": "U S VIRGIN ISLANDS",
+   "ASSET": "489915",
+   "bank_run_points": "3",
+   "classic_percentile": "96.4",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "FREEDOM BANK",
+   "STNAME": "NEW JERSEY",
+   "ASSET": "854366",
+   "bank_run_points": "3",
+   "classic_percentile": "95.2",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "STRYV BANK",
+   "STNAME": "KANSAS",
+   "ASSET": "339844",
+   "bank_run_points": "3",
+   "classic_percentile": "95.1",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "COMMERCIAL BANK",
+   "STNAME": "NEBRASKA",
+   "ASSET": "58426",
+   "bank_run_points": "3",
+   "classic_percentile": "95.0",
+   "already_failed_on": NaN
+  }
+ ],
+ "latest_top_bank_run": [
+  {
+   "NAME": "CENLAR FSB",
+   "STNAME": "NEW JERSEY",
+   "ASSET": "609003",
+   "bank_run_points": "7",
+   "classic_percentile": "3.0",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "FLORIDA CAPITAL BANK NA",
+   "STNAME": "FLORIDA",
+   "ASSET": "608651",
+   "bank_run_points": "5",
+   "classic_percentile": "64.5",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "COMMERCE WEST BANK",
+   "STNAME": "CALIFORNIA",
+   "ASSET": "1074952",
+   "bank_run_points": "5",
+   "classic_percentile": "63.7",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "STIFEL TRUST CO DELAWARE NA",
+   "STNAME": "DELAWARE",
+   "ASSET": "301688",
+   "bank_run_points": "5",
+   "classic_percentile": "29.4",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "FIRST AMERICAN TRUST FSB",
+   "STNAME": "CALIFORNIA",
+   "ASSET": "8561509",
+   "bank_run_points": "4",
+   "classic_percentile": "90.0",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "PLATINUM BANK",
+   "STNAME": "MINNESOTA",
+   "ASSET": "728772",
+   "bank_run_points": "4",
+   "classic_percentile": "88.5",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "NORTH AMERICAN BANKING CO",
+   "STNAME": "MINNESOTA",
+   "ASSET": "1393217",
+   "bank_run_points": "4",
+   "classic_percentile": "87.3",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "BANK OF GUAM",
+   "STNAME": "GUAM",
+   "ASSET": "3208624",
+   "bank_run_points": "4",
+   "classic_percentile": "86.0",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "FIRST PACIFIC BANK",
+   "STNAME": "CALIFORNIA",
+   "ASSET": "530867",
+   "bank_run_points": "4",
+   "classic_percentile": "83.2",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "FIRST NB OF LAKE JACKSON",
+   "STNAME": "TEXAS",
+   "ASSET": "202112",
+   "bank_run_points": "4",
+   "classic_percentile": "72.5",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "JOHN DEERE FINANCIAL FSB",
+   "STNAME": "WISCONSIN",
+   "ASSET": "5146307",
+   "bank_run_points": "4",
+   "classic_percentile": "65.6",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "WASHINGTON TRUST BANK",
+   "STNAME": "WASHINGTON",
+   "ASSET": "10676189",
+   "bank_run_points": "4",
+   "classic_percentile": "62.8",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "STIFEL TRUST CO NA",
+   "STNAME": "MISSOURI",
+   "ASSET": "892168",
+   "bank_run_points": "4",
+   "classic_percentile": "60.8",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "MERCHANTS&CITIZENS BANK",
+   "STNAME": "GEORGIA",
+   "ASSET": "129813",
+   "bank_run_points": "4",
+   "classic_percentile": "60.5",
+   "already_failed_on": NaN
+  },
+  {
+   "NAME": "TOLLESON PRIVATE BANK",
+   "STNAME": "TEXAS",
+   "ASSET": "930318",
+   "bank_run_points": "4",
+   "classic_percentile": "54.8",
+   "already_failed_on": NaN
+  }
+ ]
+}

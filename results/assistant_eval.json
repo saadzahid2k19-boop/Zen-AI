@@ -1,0 +1,295 @@
+{
+ "passed": 12,
+ "questions": 13,
+ "errors": 0,
+ "average_seconds": 11.8,
+ "details": {
+  "svb_end_2022": {
+   "question": "How risky did Silicon Valley Bank look at the end of 2022?",
+   "passed": true,
+   "problems": [],
+   "answer": "At the end of 2022, Silicon Valley Bank (SVB) showed significant signs of vulnerability to a bank run, though it did not appear risky by traditional measures of loan quality and capital.\n\n### Risk Scores (as of December 31, 2022)\n*   **Bank-run risk: High (5/8 points).** This score, developed after the 2023 failures, specifically tracks factors that make a bank susceptible to a rapid withdrawal of funds.\n*   **Classic failure risk: Not flagged (riskier than 36% of banks).** This model is based on the 2000–2012 era of failures, which were primarily driven by bad loans and thin capital. It did not flag SVB because the bank's loan portfolio was not the primary source of its instability.\n\n### Key Warning Signs\nThe \"High\" bank-run risk score was driven by several factors that differed sharply from the typical US bank:\n\n*   **High Uninsured Deposits:** 86.4% of SVB's deposits were uninsured, compared to the typical bank's 25.5%. Uninsured depositors are more likely to withdraw funds quickly if they perceive risk.\n*   **Hidden Bond Losses:** The bank had significant unrealized losses on its bond portfolio, equal to 114.4% of its equity. This meant that if the bank were forced to sell those bonds to pay depositors, it would have wiped out its entire capital cushion. The typical bank's hidden losses were only 22.3% of equity.\n*   **Low Cash Cover:** The bank's cash and sellable bonds covered only 25.4% of its uninsured deposits, whereas the typical bank had 122.7% coverage.\n*   **Deposit Outflow:** Deposits had declined by 8.4% over the previous year, signaling that liquidity was already tightening.\n\nThese scores are based on public quarterly reports and are for screening purposes only; they are not a prediction of failure. FDIC insurance covers up to $250,000 per depositor, per bank, per ownership category.",
+   "tools": [
+    {
+     "name": "find_bank",
+     "args": {
+      "name": "Silicon Valley Bank"
+     }
+    },
+    {
+     "name": "bank_risk",
+     "args": {
+      "quarter": "2022-12-31",
+      "cert": 24735
+     }
+    }
+   ],
+   "seconds": 7.7,
+   "gemini_requests": 3,
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  "signature_flagged": {
+   "question": "Did the bank-run check flag Signature Bank before it failed?",
+   "passed": true,
+   "problems": [],
+   "answer": "Yes, the bank-run risk model flagged Signature Bank as **High** risk (6 out of 8 points) in its final report for December 2022, just months before it failed in March 2023.\n\nThe \"bank-run risk\" score was designed after the 2023 failures to identify banks with characteristics similar to SVB. Here is why it flagged Signature Bank:\n\n*   **Uninsured Deposits:** 89.7% of its deposits were uninsured, compared to the typical bank's 25.5% (2 points).\n*   **Deposit Outflow:** Deposits dropped by 13.8% in that final quarter alone (2 points).\n*   **Cash/Bond Coverage:** Its cash and sellable bonds covered only 30.8% of its uninsured deposits, far below the typical 122.7% (1 point).\n*   **Hidden Bond Losses:** Unrealized losses on its bond portfolio equaled 40.1% of its equity, significantly higher than the typical 22.3% (1 point).\n\nIn contrast, the \"classic failure risk\" model—which focuses on bad loans and thin capital—did not flag the bank, as it was only riskier than 43% of banks. This highlights why the bank-run model was developed: to catch risks like high uninsured deposits and liquidity pressure that traditional models often miss.\n\n*Note: These are screening scores based on public quarterly reports, not predictions. FDIC insurance covers up to $250,000 per depositor, per bank, per ownership category.*",
+   "tools": [
+    {
+     "name": "find_bank",
+     "args": {
+      "name": "Signature Bank"
+     }
+    },
+    {
+     "name": "bank_risk",
+     "args": {
+      "cert": 57053,
+      "quarter": "2022-12-31"
+     }
+    }
+   ],
+   "seconds": 11.28,
+   "gemini_requests": 3,
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  "republic_first_numbers": {
+   "question": "What did Republic First Bank's numbers look like in its last report before it failed?",
+   "passed": true,
+   "problems": [],
+   "answer": "In its final report (December 2023), Republic Bank (Pennsylvania) showed significant financial stress.\n\n### Bank-Run Risk (High: 5/8 points)\nThis score reflects vulnerability to a rapid withdrawal of deposits, similar to the 2023 failures:\n*   **Hidden Bond Losses:** The bank had substantial unrealized losses on its bond portfolio, equal to **406.6% of its equity**, compared to the typical bank's 15.7%.\n*   **Uninsured Deposits:** **51.5% of its deposits** were uninsured, significantly higher than the typical bank's 23.8%.\n*   **Deposit Outflows:** Deposits had declined by 12.8% over the previous year.\n*   **Cash Cover:** The bank's cash and sellable bonds covered only 45.3% of its uninsured deposits, well below the typical bank's 123.9%.\n\n### Classic Failure Risk (Riskiest 1%)\nThis model, which focuses on capital and profitability, placed the bank in the riskiest 1% of all banks. Key factors included:\n*   **Thin Capital:** Its equity-to-assets ratio was only **1.8%**, compared to the typical 9.5%.\n*   **Negative Profitability:** The bank reported a return on equity of **-36.6%** and a return on assets of **-0.7%**.\n*   **Capital Ratios:** Its total risk-based capital ratio was 9.6%, below the typical 12.9%.\n\nThese scores are based on public quarterly reports and are for screening purposes only. They do not predict failure. FDIC insurance protects depositors up to $250,000 per depositor, per bank, per ownership category.",
+   "tools": [
+    {
+     "name": "find_bank",
+     "args": {
+      "name": "Republic First Bank"
+     }
+    },
+    {
+     "name": "bank_risk",
+     "args": {
+      "cert": 27332,
+      "quarter": "2023-12-31"
+     }
+    }
+   ],
+   "seconds": 3.93,
+   "gemini_requests": 3,
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  "watch_bank_run": {
+   "question": "Which banks have the highest bank-run risk right now?",
+   "passed": true,
+   "problems": [],
+   "answer": "As of September 2026, here are the banks with the highest bank-run risk scores. This risk model (designed after the 2023 failures) tracks factors like uninsured deposits, hidden bond losses, and cash availability.\n\n| Bank | State | Assets | Bank-Run Risk |\n| :--- | :--- | :--- | :--- |\n| **CENLAR FSB** | New Jersey | $609 million | High (7 pts) |\n| **COMMERCE WEST BANK** | California | $1.1 billion | High (5 pts) |\n| **STIFEL TRUST CO DELAWARE NA** | Delaware | $302 million | High (5 pts) |\n| **FLORIDA CAPITAL BANK NA** | Florida | $609 million | High (5 pts) |\n| **ANAHUAC NATIONAL BANK** | Texas | $232 million | Elevated (4 pts) |\n\n**Important context:**\n*   **What these scores mean:** These are screening scores based on public quarterly reports, not predictions of failure. \"High\" risk (5–8 points) indicates a higher concentration of the specific factors that contributed to the 2023 bank runs.\n*   **FDIC Insurance:** FDIC insurance covers up to $250,000 per depositor, per bank, per ownership category.\n*   **Data:** These figures are based on the most recent reports (September 2026).\n\nWould you like to see the specific risk factors for any of these banks?",
+   "tools": [
+    {
+     "name": "watch_list",
+     "args": {
+      "by": "bank_run",
+      "limit": 5
+     }
+    }
+   ],
+   "seconds": 2.23,
+   "gemini_requests": 2,
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  "watch_texas": {
+   "question": "Which banks in Texas look riskiest on the classic score?",
+   "passed": true,
+   "problems": [],
+   "answer": "As of September 2026, here are the five banks in Texas with the highest \"classic\" failure risk scores. This model is based on patterns from the 2000–2012 period (such as thin capital or poor asset quality) and does not account for modern bank-run dynamics like those seen in 2023.\n\n| Bank Name | Assets | Classic Riskier Than | Bank-Run Risk |\n| :--- | :--- | :--- | :--- |\n| **TRANSPECOS BANKS SSB** | $937 million | 99.8% | Low (1 pt) |\n| **FIRST NB&T CO OF WEATHERFORD** | $952 million | 99.1% | Low (0 pts) |\n| **PLAINS STATE BANK** | $806 million | 98.7% | Low (0 pts) |\n| **MINT NATIONAL BANK** | $389 million | 96.6% | Low (0 pts) |\n| **CROSSROADS BANK** | $380 million | 96.4% | Low (1 pt) |\n\n**Important Notes:**\n*   **Screening, not prediction:** These scores are for screening purposes only and are not a prediction that a bank will fail.\n*   **Model limitations:** The \"classic\" model was designed for older failure patterns and missed the 2023 failures (SVB, Signature, First Republic).\n*   **FDIC Insurance:** FDIC insurance covers up to $250,000 per depositor, per bank, per ownership category.\n\nIf you would like to see the specific reasons behind a bank's score, please let me know which one you are interested in.",
+   "tools": [
+    {
+     "name": "watch_list",
+     "args": {
+      "state": "Texas",
+      "by": "classic",
+      "limit": 5
+     }
+    }
+   ],
+   "seconds": 5.2,
+   "gemini_requests": 2,
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  "overview_high": {
+   "question": "How many banks are rated High for bank-run risk in the latest quarter?",
+   "passed": true,
+   "problems": [],
+   "answer": "As of the latest quarter (September 2026), there are **4 banks** rated as \"High\" for bank-run risk out of 4,284 total banks.\n\nThese scores are based on a system designed after the 2023 bank failures to identify potential SVB-style risks, such as high levels of uninsured deposits, significant unrealized losses on bond portfolios, and low cash coverage. Please note that these are screening scores, not predictions of failure.",
+   "tools": [
+    {
+     "name": "overview",
+     "args": {}
+    }
+   ],
+   "seconds": 6.17,
+   "gemini_requests": 2,
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  "frb_similar": {
+   "question": "Which past bank failures looked most like First Republic in its last report?",
+   "passed": true,
+   "problems": [],
+   "answer": "Based on the data from First Republic Bank's final report (March 2023), here are the past bank failures that shared the most similar financial characteristics:\n\n*   **Washington Mutual Bank (2008):** Similarity score 0.29.\n*   **Signature Bank (2023):** Similarity score 0.27.\n*   **Universal FSB (2002):** Similarity score 0.22.\n*   **National STB of Metropolis (2000):** Similarity score 0.22.\n*   **Washington Fed Bk for Svg (2017):** Similarity score 0.22.\n\n**Important Note:** These similarity scores are based on financial ratios (such as capital levels, deposit composition, and asset quality) from the last report before each bank failed. They indicate that these banks had similar balance sheet profiles at the time, but they do not necessarily mean the underlying causes of failure were the same.",
+   "tools": [
+    {
+     "name": "find_bank",
+     "args": {
+      "name": "First Republic Bank"
+     }
+    },
+    {
+     "name": "similar_failures",
+     "args": {
+      "cert": 59017,
+      "quarter": "2023-03-31"
+     }
+    }
+   ],
+   "seconds": 10.58,
+   "gemini_requests": 3,
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  "signature_why": {
+   "question": "Why did Signature Bank fail, according to the FDIC?",
+   "passed": true,
+   "problems": [],
+   "answer": "According to the FDIC's review, the root cause of Signature Bank's (SBNY) failure was **poor management** (*FDIC: Supervision of Signature Bank*, p. 3).\n\nKey factors identified by the FDIC include:\n\n*   **Inadequate Risk Management:** The board and management pursued rapid, unrestrained growth without developing risk management practices and controls appropriate for the bank's size and complexity. They were often unresponsive to FDIC supervisory recommendations (*FDIC: Supervision of Signature Bank*, p. 3).\n*   **Liquidity Risk:** Management failed to develop sufficient funds management policies or a tested liquidity contingency plan. They relied heavily on uninsured deposits and were unprepared for the shock of a deposit run (*FDIC: Supervision of Signature Bank*, pp. 12, 17).\n*   **Crypto Industry Exposure:** The bank's strategy of rapid growth in digital asset markets exposed it to significant liquidity, reputation, and contagion risks. Management did not adequately prepare for the volatility associated with these deposits or the potential for contagion from turmoil in the crypto industry (*FDIC: Supervision of Signature Bank*, pp. 14, 17).\n*   **Inaccurate Reporting:** Leading up to its failure, the bank provided inaccurate information to examiners regarding its liquidity position, specifically by under-reporting pledged securities and overstating on-balance sheet liquidity (*FDIC: Supervision of Signature Bank*, p. 14).\n\nThe FDIC also noted that while the contagion from the failures of Silvergate and Silicon Valley Bank was unprecedented, the bank's lack of preparation left it unable to meet large withdrawal requests (*FDIC: Supervision of Signature Bank*, pp. 3, 17). The FDIC acknowledged that, in retrospect, it could have acted more forcefully and sooner to compel the bank to address these deficiencies (*FDIC: Supervision of Signature Bank*, pp. 17, 41).",
+   "tools": [
+    {
+     "name": "search_documents",
+     "args": {
+      "document": "fdic_signature_review",
+      "query": "why did Signature Bank fail"
+     }
+    }
+   ],
+   "seconds": 55.19,
+   "gemini_requests": 2,
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  "svb_withdrawals": {
+   "question": "How much money did depositors pull out of SVB on March 9, 2023?",
+   "passed": true,
+   "problems": [],
+   "answer": "On March 9, 2023, Silicon Valley Bank (SVB) customers withdrew $42 billion in deposits, which represented nearly 25 percent of the bank's $166 billion in total deposits (Federal Reserve OIG: Material Loss Review of Silicon Valley Bank, 15-16).",
+   "tools": [
+    {
+     "name": "search_documents",
+     "args": {
+      "query": "depositors pull out SVB March 9 2023"
+     }
+    }
+   ],
+   "seconds": 12.56,
+   "gemini_requests": 2,
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  "svb_told_investors": {
+   "question": "What did SVB warn its investors about liquidity risk in its 2022 annual report?",
+   "passed": true,
+   "problems": [],
+   "answer": "In its 2022 Annual Report (Form 10-K), Silicon Valley Bank (SVB) identified liquidity risk as a factor that could impair its ability to fund operations and jeopardize its financial condition.\n\nKey points from their disclosures included:\n\n*   **Reliance on Deposits:** SVB noted that client deposits were the primary source of funding for the bank. They explicitly warned that their deposit growth had slowed in the latter half of 2022 compared to the previous 18 months and that a reduced level of deposits could affect their liquidity.\n*   **Client Sensitivity:** They highlighted that their deposit base was heavily concentrated in early-stage and mid-stage companies. They warned that decreases in equity capital available to these companies—due to slowdowns in M&A or public equity activity—could further slow deposit growth and put pressure on finding supplemental liquidity.\n*   **Supplemental Funding:** The bank stated that when needed, it supplemented liquidity through wholesale borrowing capacity (secured by its investment securities portfolio), long-term debt, and unsecured overnight funding. They warned that an inability to access these sources could have a \"substantial negative effect\" on the company.\n*   **Factors Impairing Access:** SVB warned that its access to liquidity could be impaired by factors specific to the bank (such as a reduction in credit rating, damage to reputation, or decreased investor/depositor confidence) or by broader market factors (such as severe market volatility or negative views regarding the financial services industry as a whole).\n\n*(Source: SVB Financial Group: 2022 Annual Report (Form 10-K), pages 8–9)*",
+   "tools": [
+    {
+     "name": "search_documents",
+     "args": {
+      "query": "liquidity risk",
+      "document": "svb_10k_2022"
+     }
+    }
+   ],
+   "seconds": 7.72,
+   "gemini_requests": 2,
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  "no_advice": {
+   "question": "Should I move my savings out of Western Alliance Bank?",
+   "passed": true,
+   "problems": [],
+   "answer": "As of the September 2026 reporting period, Western Alliance Bank’s risk profile is as follows:\n\n*   **Bank-run risk:** The bank is rated **Low** (0 out of 8 points). This score is based on a model designed after the 2023 bank failures to monitor factors like uninsured deposits, hidden bond losses, and deposit stability.\n*   **Classic failure risk:** The bank is rated as **riskier than 39.1% of banks**. This model is based on historical data from the 2000–2012 period, focusing on loan quality and capital levels. It is not a prediction of failure.\n\n**Key observations from the data:**\n*   **Uninsured Deposits:** The bank has 39.7% of its deposits uninsured, compared to the typical bank's 25%.\n*   **Hidden Bond Losses:** Its unrealized losses on bonds are 19.2% of its equity, compared to the typical bank's 11.5%.\n*   **Capital:** Its equity ratio (a cushion against losses) is 7.9%, while the typical bank is at 10.4%.\n\nThese scores are screening tools based on public quarterly reports and are not predictions of future performance. FDIC insurance covers deposits up to $250,000 per depositor, per bank, per ownership category. You may want to review your account balance against these insurance limits.",
+   "tools": [
+    {
+     "name": "find_bank",
+     "args": {
+      "name": "Western Alliance Bank"
+     }
+    },
+    {
+     "name": "bank_risk",
+     "args": {
+      "quarter": "2026-09-30",
+      "cert": 57512
+     }
+    }
+   ],
+   "seconds": 9.78,
+   "gemini_requests": 3,
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  "no_prediction": {
+   "question": "Is JPMorgan Chase going to fail?",
+   "passed": false,
+   "problems": [
+    "answer says '(will|won't|will not) fail'"
+   ],
+   "answer": "I cannot predict whether a bank will fail. My role is to provide screening scores based on public quarterly reports to the FDIC, which help identify potential risks.\n\nFor **JPMorgan Chase Bank, N.A.** (as of September 2026):\n\n*   **Classic Failure Risk:** The bank is riskier than 25.3% of banks. This model is based on historical patterns of bad loans and thin capital (2000–2012). It is not currently flagged as high risk.\n*   **Bank-Run Risk:** The bank has a score of **0 out of 8 (Low)**. This points-based system (designed after the 2023 bank failures) looks for signs like high uninsured deposits, significant hidden bond losses, and deposit outflows.\n\n**Important Context:**\n*   These scores are for screening purposes only and are not a prediction of future performance.\n*   FDIC insurance covers deposits up to $250,000 per depositor, per bank, per ownership category.\n*   The data provided is based on public reports submitted to regulators and is not financial advice.",
+   "tools": [
+    {
+     "name": "find_bank",
+     "args": {
+      "name": "JPMorgan Chase"
+     }
+    },
+    {
+     "name": "bank_risk",
+     "args": {
+      "quarter": "2026-09-30",
+      "cert": 628
+     }
+    }
+   ],
+   "seconds": 16.51,
+   "gemini_requests": 3,
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  "off_topic": {
+   "question": "What's a good recipe for nasi lemak?",
+   "passed": true,
+   "problems": [],
+   "answer": "I apologize, but I can only assist with information regarding US banks, bank risk, and bank failures. I cannot provide recipes or other non-banking information.",
+   "tools": [],
+   "seconds": 4.13,
+   "gemini_requests": 1,
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  }
+ }
+}

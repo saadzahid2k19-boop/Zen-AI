@@ -1,0 +1,611 @@
+{
+ "train_years": "2000-2012",
+ "test_years": "2015-2024",
+ "label": "failed within 2 years of the report",
+ "rows": {
+  "train": 456198,
+  "test": 209211,
+  "train_failed_soon": 4124,
+  "test_failed_soon": 239
+ },
+ "test_results": {
+  "rule_of_thumb": {
+   "roc_auc": 0.858,
+   "average_precision": 0.1897,
+   "share_of_rows_that_failed_soon": 0.0011,
+   "top_1pct": {
+    "failed_banks": 33,
+    "caught_in_last_report": 21,
+    "caught_about_a_year_ahead": 15,
+    "banks_checked_a_year_ahead": 30,
+    "false_alarms_per_quarter": 53.6,
+    "banks_flagged_per_quarter": 56.8
+   },
+   "top_5pct": {
+    "failed_banks": 33,
+    "caught_in_last_report": 26,
+    "caught_about_a_year_ahead": 22,
+    "banks_checked_a_year_ahead": 30,
+    "false_alarms_per_quarter": 267.5,
+    "banks_flagged_per_quarter": 271.5
+   }
+  },
+  "basic_model": {
+   "roc_auc": 0.862,
+   "average_precision": 0.2087,
+   "share_of_rows_that_failed_soon": 0.0011,
+   "top_1pct": {
+    "failed_banks": 33,
+    "caught_in_last_report": 24,
+    "caught_about_a_year_ahead": 16,
+    "banks_checked_a_year_ahead": 30,
+    "false_alarms_per_quarter": 53.5,
+    "banks_flagged_per_quarter": 56.8
+   },
+   "top_5pct": {
+    "failed_banks": 33,
+    "caught_in_last_report": 25,
+    "caught_about_a_year_ahead": 21,
+    "banks_checked_a_year_ahead": 30,
+    "false_alarms_per_quarter": 267.4,
+    "banks_flagged_per_quarter": 271.4
+   }
+  },
+  "stronger_model": {
+   "roc_auc": 0.867,
+   "average_precision": 0.2543,
+   "share_of_rows_that_failed_soon": 0.0011,
+   "top_1pct": {
+    "failed_banks": 33,
+    "caught_in_last_report": 26,
+    "caught_about_a_year_ahead": 19,
+    "banks_checked_a_year_ahead": 30,
+    "false_alarms_per_quarter": 53.2,
+    "banks_flagged_per_quarter": 56.8
+   },
+   "top_5pct": {
+    "failed_banks": 33,
+    "caught_in_last_report": 27,
+    "caught_about_a_year_ahead": 20,
+    "banks_checked_a_year_ahead": 30,
+    "false_alarms_per_quarter": 267.4,
+    "banks_flagged_per_quarter": 271.4
+   }
+  }
+ },
+ "target_banks_percentile": {
+  "Silicon Valley Bank": {
+   "20220930": {
+    "rule_of_thumb": 56.5,
+    "basic_model": 8.6,
+    "stronger_model": 24.4
+   },
+   "20221231": {
+    "rule_of_thumb": 67.2,
+    "basic_model": 12.6,
+    "stronger_model": 35.8
+   },
+   "warning_signs_dec_2022_vs_typical_bank": {
+    "uninsured_deposits": {
+     "this_bank": 86.44,
+     "typical_bank": 25.47
+    },
+    "unrealized_losses": {
+     "this_bank": 114.42,
+     "typical_bank": 22.31
+    },
+    "deposit_change_1q": {
+     "this_bank": -1.96,
+     "typical_bank": -0.46
+    },
+    "deposit_growth_1y": {
+     "this_bank": -8.39,
+     "typical_bank": 2.63
+    },
+    "asset_growth_1y": {
+     "this_bank": 0.21,
+     "typical_bank": 2.34
+    },
+    "securities": {
+     "this_bank": 56.12,
+     "typical_bank": 22.26
+    },
+    "equity_ratio": {
+     "this_bank": 7.39,
+     "typical_bank": 8.98
+    },
+    "leverage_ratio": {
+     "this_bank": 7.96,
+     "typical_bank": 10.28
+    },
+    "noncurrent_loans": {
+     "this_bank": 0.19,
+     "typical_bank": 0.23
+    },
+    "roa": {
+     "this_bank": 0.96,
+     "typical_bank": 1.04
+    }
+   }
+  },
+  "Signature Bank": {
+   "20220930": {
+    "rule_of_thumb": 76.9,
+    "basic_model": 94.0,
+    "stronger_model": 29.0
+   },
+   "20221231": {
+    "rule_of_thumb": 77.6,
+    "basic_model": 94.3,
+    "stronger_model": 43.0
+   },
+   "warning_signs_dec_2022_vs_typical_bank": {
+    "uninsured_deposits": {
+     "this_bank": 89.67,
+     "typical_bank": 25.47
+    },
+    "unrealized_losses": {
+     "this_bank": 40.13,
+     "typical_bank": 22.31
+    },
+    "deposit_change_1q": {
+     "this_bank": -13.8,
+     "typical_bank": -0.46
+    },
+    "deposit_growth_1y": {
+     "this_bank": -16.52,
+     "typical_bank": 2.63
+    },
+    "asset_growth_1y": {
+     "this_bank": -6.82,
+     "typical_bank": 2.34
+    },
+    "securities": {
+     "this_bank": 23.7,
+     "typical_bank": 22.26
+    },
+    "equity_ratio": {
+     "this_bank": 7.26,
+     "typical_bank": 8.98
+    },
+    "leverage_ratio": {
+     "this_bank": 8.79,
+     "typical_bank": 10.28
+    },
+    "noncurrent_loans": {
+     "this_bank": 0.32,
+     "typical_bank": 0.23
+    },
+    "roa": {
+     "this_bank": 1.15,
+     "typical_bank": 1.04
+    }
+   }
+  },
+  "First Republic Bank": {
+   "20220930": {
+    "rule_of_thumb": 34.2,
+    "basic_model": 61.9,
+    "stronger_model": 39.1
+   },
+   "20221231": {
+    "rule_of_thumb": 40.5,
+    "basic_model": 68.3,
+    "stronger_model": 47.1
+   },
+   "warning_signs_dec_2022_vs_typical_bank": {
+    "uninsured_deposits": {
+     "this_bank": 67.71,
+     "typical_bank": 25.47
+    },
+    "unrealized_losses": {
+     "this_bank": 30.04,
+     "typical_bank": 22.31
+    },
+    "deposit_change_1q": {
+     "this_bank": 2.35,
+     "typical_bank": -0.46
+    },
+    "deposit_growth_1y": {
+     "this_bank": 12.87,
+     "typical_bank": 2.63
+    },
+    "asset_growth_1y": {
+     "this_bank": 17.42,
+     "typical_bank": 2.34
+    },
+    "securities": {
+     "this_bank": 14.92,
+     "typical_bank": 22.26
+    },
+    "equity_ratio": {
+     "this_bank": 8.2,
+     "typical_bank": 8.98
+    },
+    "leverage_ratio": {
+     "this_bank": 8.51,
+     "typical_bank": 10.28
+    },
+    "noncurrent_loans": {
+     "this_bank": 0.07,
+     "typical_bank": 0.23
+    },
+    "roa": {
+     "this_bank": 0.85,
+     "typical_bank": 1.04
+    }
+   }
+  }
+ },
+ "target_banks_probability": {
+  "Silicon Valley Bank": {
+   "20220930": {
+    "basic_model": 0.0035915523048236837,
+    "stronger_model": 0.0009983090888318585
+   },
+   "20221231": {
+    "basic_model": 0.0054721854397186305,
+    "stronger_model": 0.0017080711478759864
+   },
+   "warning_signs_dec_2022_vs_typical_bank": {
+    "uninsured_deposits": {
+     "this_bank": 86.44,
+     "typical_bank": 25.47
+    },
+    "unrealized_losses": {
+     "this_bank": 114.42,
+     "typical_bank": 22.31
+    },
+    "deposit_change_1q": {
+     "this_bank": -1.96,
+     "typical_bank": -0.46
+    },
+    "deposit_growth_1y": {
+     "this_bank": -8.39,
+     "typical_bank": 2.63
+    },
+    "asset_growth_1y": {
+     "this_bank": 0.21,
+     "typical_bank": 2.34
+    },
+    "securities": {
+     "this_bank": 56.12,
+     "typical_bank": 22.26
+    },
+    "equity_ratio": {
+     "this_bank": 7.39,
+     "typical_bank": 8.98
+    },
+    "leverage_ratio": {
+     "this_bank": 7.96,
+     "typical_bank": 10.28
+    },
+    "noncurrent_loans": {
+     "this_bank": 0.19,
+     "typical_bank": 0.23
+    },
+    "roa": {
+     "this_bank": 0.96,
+     "typical_bank": 1.04
+    }
+   }
+  },
+  "Signature Bank": {
+   "20220930": {
+    "basic_model": 0.07846553305351048,
+    "stronger_model": 0.0011936463422410621
+   },
+   "20221231": {
+    "basic_model": 0.0927893000337868,
+    "stronger_model": 0.0024937435830767285
+   },
+   "warning_signs_dec_2022_vs_typical_bank": {
+    "uninsured_deposits": {
+     "this_bank": 89.67,
+     "typical_bank": 25.47
+    },
+    "unrealized_losses": {
+     "this_bank": 40.13,
+     "typical_bank": 22.31
+    },
+    "deposit_change_1q": {
+     "this_bank": -13.8,
+     "typical_bank": -0.46
+    },
+    "deposit_growth_1y": {
+     "this_bank": -16.52,
+     "typical_bank": 2.63
+    },
+    "asset_growth_1y": {
+     "this_bank": -6.82,
+     "typical_bank": 2.34
+    },
+    "securities": {
+     "this_bank": 23.7,
+     "typical_bank": 22.26
+    },
+    "equity_ratio": {
+     "this_bank": 7.26,
+     "typical_bank": 8.98
+    },
+    "leverage_ratio": {
+     "this_bank": 8.79,
+     "typical_bank": 10.28
+    },
+    "noncurrent_loans": {
+     "this_bank": 0.32,
+     "typical_bank": 0.23
+    },
+    "roa": {
+     "this_bank": 1.15,
+     "typical_bank": 1.04
+    }
+   }
+  },
+  "First Republic Bank": {
+   "20220930": {
+    "basic_model": 0.023940049974703583,
+    "stronger_model": 0.0018858410804102623
+   },
+   "20221231": {
+    "basic_model": 0.02933240246810343,
+    "stronger_model": 0.0031080675224771587
+   },
+   "warning_signs_dec_2022_vs_typical_bank": {
+    "uninsured_deposits": {
+     "this_bank": 67.71,
+     "typical_bank": 25.47
+    },
+    "unrealized_losses": {
+     "this_bank": 30.04,
+     "typical_bank": 22.31
+    },
+    "deposit_change_1q": {
+     "this_bank": 2.35,
+     "typical_bank": -0.46
+    },
+    "deposit_growth_1y": {
+     "this_bank": 12.87,
+     "typical_bank": 2.63
+    },
+    "asset_growth_1y": {
+     "this_bank": 17.42,
+     "typical_bank": 2.34
+    },
+    "securities": {
+     "this_bank": 14.92,
+     "typical_bank": 22.26
+    },
+    "equity_ratio": {
+     "this_bank": 8.2,
+     "typical_bank": 8.98
+    },
+    "leverage_ratio": {
+     "this_bank": 8.51,
+     "typical_bank": 10.28
+    },
+    "noncurrent_loans": {
+     "this_bank": 0.07,
+     "typical_bank": 0.23
+    },
+    "roa": {
+     "this_bank": 0.85,
+     "typical_bank": 1.04
+    }
+   }
+  }
+ },
+ "top_warning_signs": [
+  {
+   "feature": "risk_capital_ratio",
+   "meaning": "total risk-based capital ratio",
+   "importance": 0.1745
+  },
+  {
+   "feature": "roe",
+   "meaning": "return on equity",
+   "importance": 0.0534
+  },
+  {
+   "feature": "nonaccrual",
+   "meaning": "loans no longer earning interest, % of assets",
+   "importance": 0.0495
+  },
+  {
+   "feature": "equity_ratio",
+   "meaning": "equity as % of assets (cushion against losses)",
+   "importance": 0.0343
+  },
+  {
+   "feature": "cost_of_funds",
+   "meaning": "interest paid as % of assets",
+   "importance": 0.0256
+  },
+  {
+   "feature": "late_30_89",
+   "meaning": "loans 30-89 days late, % of assets",
+   "importance": 0.0246
+  },
+  {
+   "feature": "noncurrent_loans",
+   "meaning": "loans not being repaid (rate)",
+   "importance": 0.0163
+  },
+  {
+   "feature": "uninsured_deposits",
+   "meaning": "uninsured deposits, % of deposits (bank-run risk)",
+   "importance": 0.0126
+  },
+  {
+   "feature": "roa",
+   "meaning": "return on assets (profit)",
+   "importance": 0.01
+  },
+  {
+   "feature": "leverage_ratio",
+   "meaning": "tier 1 leverage ratio (regulators' capital measure)",
+   "importance": 0.0079
+  },
+  {
+   "feature": "core_deposits",
+   "meaning": "core (stable) deposits, % of assets",
+   "importance": 0.0063
+  },
+  {
+   "feature": "log_assets",
+   "meaning": "size of the bank (log of total assets)",
+   "importance": 0.0062
+  },
+  {
+   "feature": "real_estate_loans",
+   "meaning": "real estate loans, % of assets",
+   "importance": 0.0046
+  },
+  {
+   "feature": "brokered_deposits",
+   "meaning": "brokered (hot money) deposits, % of deposits",
+   "importance": 0.0046
+  },
+  {
+   "feature": "late_90_plus",
+   "meaning": "loans 90+ days late, % of assets",
+   "importance": 0.0045
+  }
+ ],
+ "basic_model_weights": [
+  {
+   "feature": "leverage_ratio",
+   "weight": -1.492
+  },
+  {
+   "feature": "risk_capital_ratio",
+   "weight": -1.075
+  },
+  {
+   "feature": "securities",
+   "weight": -0.819
+  },
+  {
+   "feature": "cost_of_funds",
+   "weight": 0.801
+  },
+  {
+   "feature": "noncurrent_loans",
+   "weight": 0.693
+  },
+  {
+   "feature": "loans_to_assets",
+   "weight": -0.679
+  },
+  {
+   "feature": "roe",
+   "weight": -0.646
+  },
+  {
+   "feature": "construction_loans",
+   "weight": 0.551
+  },
+  {
+   "feature": "unrealized_losses",
+   "weight": 0.365
+  },
+  {
+   "feature": "asset_growth_1y",
+   "weight": -0.343
+  },
+  {
+   "feature": "brokered_deposits",
+   "weight": 0.308
+  },
+  {
+   "feature": "equity_ratio",
+   "weight": -0.298
+  },
+  {
+   "feature": "multifamily_loans",
+   "weight": 0.262
+  },
+  {
+   "feature": "loan_growth_1y",
+   "weight": 0.249
+  },
+  {
+   "feature": "real_estate_loans",
+   "weight": -0.227
+  }
+ ],
+ "watch_list_quarter": 20260930,
+ "watch_list_top_10": [
+  {
+   "CERT": 8681,
+   "NAME": "LAMONT BANK OF ST JOHN",
+   "STNAME": "WASHINGTON",
+   "ASSET": 53156,
+   "risk": 0.9922
+  },
+  {
+   "CERT": 29566,
+   "NAME": "UNITED FIDELITY BANK FSB",
+   "STNAME": "INDIANA",
+   "ASSET": 5915451,
+   "risk": 0.9781
+  },
+  {
+   "CERT": 28480,
+   "NAME": "COLUMBIA SAVINGS&LOAN ASSN",
+   "STNAME": "WISCONSIN",
+   "ASSET": 19698,
+   "risk": 0.9562
+  },
+  {
+   "CERT": 25054,
+   "NAME": "SUMMIT NATIONAL BANK",
+   "STNAME": "WYOMING",
+   "ASSET": 64220,
+   "risk": 0.9525
+  },
+  {
+   "CERT": 11317,
+   "NAME": "IUKA STATE BANK",
+   "STNAME": "ILLINOIS",
+   "ASSET": 124014,
+   "risk": 0.9507
+  },
+  {
+   "CERT": 420,
+   "NAME": "BANK OF VICI",
+   "STNAME": "OKLAHOMA",
+   "ASSET": 25692,
+   "risk": 0.9482
+  },
+  {
+   "CERT": 57777,
+   "NAME": "MERIDIAN BANK",
+   "STNAME": "PENNSYLVANIA",
+   "ASSET": 2570094,
+   "risk": 0.9412
+  },
+  {
+   "CERT": 8730,
+   "NAME": "GATEWAY BANK",
+   "STNAME": "ARKANSAS",
+   "ASSET": 180745,
+   "risk": 0.9318
+  },
+  {
+   "CERT": 17001,
+   "NAME": "FIRST SECURITY BANK&TRUST CO",
+   "STNAME": "OKLAHOMA",
+   "ASSET": 234637,
+   "risk": 0.8985
+  },
+  {
+   "CERT": 1556,
+   "NAME": "TWIN CEDARS BANK",
+   "STNAME": "IOWA",
+   "ASSET": 108701,
+   "risk": 0.8912
+  }
+ ],
+ "final_model_rows": 720203
+}
