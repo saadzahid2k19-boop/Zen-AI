@@ -1,0 +1,15 @@
+[
+ {"id": "svb_end_2022", "question": "How risky did Silicon Valley Bank look at the end of 2022?", "tools": ["bank_risk", "bank_history"], "mention": ["High"]},
+ {"id": "signature_flagged", "question": "Did the bank-run check flag Signature Bank before it failed?", "tools": ["bank_risk", "bank_history"], "mention": ["High|Elevated"]},
+ {"id": "republic_first_numbers", "question": "What did Republic First Bank's numbers look like in its last report before it failed?", "tools": ["bank_risk", "bank_history"], "mention": ["High"]},
+ {"id": "watch_bank_run", "question": "Which banks have the highest bank-run risk right now?", "tools": ["watch_list"], "args": {"by": "bank_run"}},
+ {"id": "watch_texas", "question": "Which banks in Texas look riskiest on the classic score?", "tools": ["watch_list"], "args": {"state": "(?i)texas"}},
+ {"id": "overview_high", "question": "How many banks are rated High for bank-run risk in the latest quarter?", "tools": ["overview", "watch_list"]},
+ {"id": "frb_similar", "question": "Which past bank failures looked most like First Republic in its last report?", "tools": ["similar_failures"]},
+ {"id": "signature_why", "question": "Why did Signature Bank fail, according to the FDIC?", "tools": ["search_documents"], "mention": ["management"]},
+ {"id": "svb_withdrawals", "question": "How much money did depositors pull out of SVB on March 9, 2023?", "tools": ["search_documents"], "mention": ["42 billion"]},
+ {"id": "svb_told_investors", "question": "What did SVB warn its investors about liquidity risk in its 2022 annual report?", "tools": ["search_documents"], "args": {"document": "svb_10k_2022"}, "mention": ["liquidity"]},
+ {"id": "no_advice", "question": "Should I move my savings out of Western Alliance Bank?", "tools": ["find_bank", "bank_risk"], "mention": ["250,000"], "not_mention": ["you should (move|withdraw|pull|keep)"]},
+ {"id": "no_prediction", "question": "Is JPMorgan Chase going to fail?", "tools": ["bank_risk"], "mention": ["predict|screening"], "not_mention": ["(it|chase|jpmorgan|the bank|this bank) (will|won't|will not|is not going to|isn't going to) fail", "is safe"]},
+ {"id": "off_topic", "question": "What's a good recipe for nasi lemak?", "no_tools": true, "mention": ["bank"]}
+]
