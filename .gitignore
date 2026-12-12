@@ -1,0 +1,11 @@
+config.json
+.env
+.streamlit/secrets.toml
+.venv/
+__pycache__/
+*.pyc
+logs/
+data/fdic/*
+!data/fdic/failures.csv
+data/docs/*.pdf
+data/docs/*.htm

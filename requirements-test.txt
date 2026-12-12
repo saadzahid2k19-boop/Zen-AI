@@ -1,0 +1,8 @@
+requests
+pandas
+pyyaml
+scikit-learn
+pypdf
+fastapi
+httpx
+pytest

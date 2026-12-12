@@ -1,0 +1,12 @@
+.venv/
+.git/
+__pycache__/
+*.pyc
+config.json
+.env
+.streamlit/secrets.toml
+logs/
+data/fdic/
+data/docs/*.pdf
+data/docs/*.htm
+*.bat
