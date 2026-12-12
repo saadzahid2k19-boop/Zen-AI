@@ -10,7 +10,7 @@ It gives every bank two scores, because the 2023 failures showed that one isn't 
 - **Bank-run risk:** a points check for what sank SVB, Signature and First Republic (uninsured deposits, hidden bond
   losses, too little cash, deposits leaving).
 
-**Live demo:** _(link added once it's online)_ (60 AI answers a day; bank scores, charts and the watch list always work)
+**Live demo:** [zen-ai-banking.streamlit.app](https://zen-ai-banking.streamlit.app/) (60 AI answers a day; bank scores, charts and the watch list always work. If it has been asleep, it takes a minute to wake up)
 
 > Screening scores from public data, not predictions that any bank will fail, and not financial advice.
 
