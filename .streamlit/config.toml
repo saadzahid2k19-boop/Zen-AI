@@ -1,0 +1,11 @@
+# Zen AI's colours (taken from US banknotes; ui.py has the rest of the look)
+[theme]
+base = "dark"
+primaryColor = "#86C2A2"
+backgroundColor = "#172720"
+secondaryBackgroundColor = "#1F332A"
+textColor = "#E8EBDF"
+font = "sans-serif"
+
+[browser]
+gatherUsageStats = false
